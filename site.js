@@ -13,7 +13,6 @@ const library = document.querySelector(".album-library");
 const allTracks = [...library.querySelectorAll("[data-track]")];
 const modeInputs = library.querySelectorAll("[name=music-mode]");
 const trackGroups = library.querySelectorAll(".track-group");
-const chiquitoGroup = library.querySelector('[aria-labelledby="pistas-chiquito"]');
 const playerPanel = document.querySelector(".album-player");
 const playerSteps = document.querySelector(".player-steps");
 const trackBack = document.querySelector("#track-back");
@@ -87,7 +86,7 @@ function selectMusicMode(nextMode) {
   mode = nextMode;
   const isChiquito = mode === "chiquito";
   playlist = allTracks.filter((button) => (button.dataset.variant === "chiquito") === isChiquito);
-  for (const group of trackGroups) group.hidden = (group === chiquitoGroup) !== isChiquito;
+  for (const group of trackGroups) group.hidden = group.hasAttribute("data-chiquito-group") !== isChiquito;
   for (const input of modeInputs) input.checked = input.value === mode;
   updateTrackDownloads();
   selectTrack(Math.max(0, playlist.findIndex((button) => button.dataset.track === track)), wasPlaying);
