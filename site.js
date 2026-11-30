@@ -21,6 +21,7 @@ const trackVersion = document.querySelector("#track-version");
 let trackIndex = 0;
 let mode = "chiptune";
 let playerNotice = "";
+const modeLabels = { chiptune: "Chiptune", epic: "Epic", chiquito: "Chiquito" };
 
 function setPlayerNotice(message) {
   playerNotice = message;
@@ -28,14 +29,14 @@ function setPlayerNotice(message) {
 }
 
 function trackFilename(button) {
-  return button.dataset.track + "-" + mode + ".mp3";
+  return button.dataset.track + "-" + (button.dataset.variant || mode) + ".mp3";
 }
 
 function showTrack() {
   const button = playlist[trackIndex];
   for (const item of playlist) item.removeAttribute("aria-current");
   button.setAttribute("aria-current", "true");
-  const label = mode === "epic" ? "Epic" : "Chiptune";
+  const label = modeLabels[button.dataset.variant || mode];
   nowPlaying.textContent = button.textContent;
   trackVersion.textContent = label;
   player.setAttribute("aria-label", button.textContent + " · " + label);
@@ -66,8 +67,8 @@ const trackDownloads = playlist.map((button, index) => {
 
 function updateTrackDownloads() {
   const label = translateText("Descargar");
-  const version = mode === "epic" ? "Epic" : "Chiptune";
   for (const { button, link } of trackDownloads) {
+    const version = modeLabels[button.dataset.variant || mode];
     link.download = trackFilename(button);
     link.href = "media/ost/" + link.download;
     link.textContent = label;
