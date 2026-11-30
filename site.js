@@ -10,7 +10,10 @@ if ("ResizeObserver" in window) {
 const player = document.querySelector("#ost-player");
 const gameTrailer = document.querySelector("#game-trailer-player");
 const library = document.querySelector(".album-library");
-const playlist = [...library.querySelectorAll("[data-track]")];
+const allTracks = [...library.querySelectorAll("[data-track]")];
+const modeInputs = library.querySelectorAll("[name=music-mode]");
+const trackGroups = library.querySelectorAll(".track-group");
+const chiquitoGroup = library.querySelector('[aria-labelledby="pistas-chiquito"]');
 const playerPanel = document.querySelector(".album-player");
 const playerSteps = document.querySelector(".player-steps");
 const trackBack = document.querySelector("#track-back");
@@ -19,6 +22,7 @@ const playerMessage = document.querySelector("#player-message");
 const nowPlaying = document.querySelector("#now-playing");
 const trackVersion = document.querySelector("#track-version");
 let trackIndex = 0;
+let playlist = [];
 let mode = "chiptune";
 let playerNotice = "";
 const modeLabels = { chiptune: "Chiptune", epic: "Epic", chiquito: "Chiquito" };
@@ -34,7 +38,7 @@ function trackFilename(button) {
 
 function showTrack() {
   const button = playlist[trackIndex];
-  for (const item of playlist) item.removeAttribute("aria-current");
+  for (const item of allTracks) item.removeAttribute("aria-current");
   button.setAttribute("aria-current", "true");
   const label = modeLabels[button.dataset.variant || mode];
   nowPlaying.textContent = button.textContent;
@@ -57,8 +61,8 @@ function selectTrack(index, autoplay) {
   }
 }
 
-const trackDownloads = playlist.map((button, index) => {
-  button.addEventListener("click", () => selectTrack(index, true));
+const trackDownloads = allTracks.map((button) => {
+  button.addEventListener("click", () => selectTrack(playlist.indexOf(button), true));
   const link = document.createElement("a");
   link.className = "track-download";
   button.after(link);
@@ -68,6 +72,7 @@ const trackDownloads = playlist.map((button, index) => {
 function updateTrackDownloads() {
   const label = translateText("Descargar");
   for (const { button, link } of trackDownloads) {
+    if (!playlist.includes(button)) continue;
     const version = modeLabels[button.dataset.variant || mode];
     link.download = trackFilename(button);
     link.href = "media/ost/" + link.download;
@@ -75,15 +80,21 @@ function updateTrackDownloads() {
     link.setAttribute("aria-label", label + " · " + button.textContent.trim() + " · " + version);
   }
 }
-updateTrackDownloads();
 
-for (const input of library.querySelectorAll("[name=music-mode]")) {
-  input.addEventListener("change", () => {
-    const wasPlaying = !player.paused && !player.ended;
-    mode = input.value;
-    updateTrackDownloads();
-    selectTrack(trackIndex, wasPlaying);
-  });
+function selectMusicMode(nextMode) {
+  const track = playlist[trackIndex]?.dataset.track;
+  const wasPlaying = !player.paused && !player.ended;
+  mode = nextMode;
+  const isChiquito = mode === "chiquito";
+  playlist = allTracks.filter((button) => (button.dataset.variant === "chiquito") === isChiquito);
+  for (const group of trackGroups) group.hidden = (group === chiquitoGroup) !== isChiquito;
+  for (const input of modeInputs) input.checked = input.value === mode;
+  updateTrackDownloads();
+  selectTrack(Math.max(0, playlist.findIndex((button) => button.dataset.track === track)), wasPlaying);
+}
+
+for (const input of modeInputs) {
+  input.addEventListener("change", () => selectMusicMode(input.value));
 }
 
 const imageViewer = document.querySelector(".image-viewer");
@@ -157,9 +168,9 @@ player.addEventListener("error", () => {
   playerPanel.classList.remove("is-playing");
   setPlayerNotice("Esta pista no se ha podido cargar.");
 });
+selectMusicMode(location.hash === "#pistas-chiquito" ? "chiquito" : "chiptune");
 library.hidden = false;
 playerSteps.hidden = false;
-showTrack();
 document.addEventListener("xilotron-language-change", () => {
   showTrack();
   updateTrackDownloads();
