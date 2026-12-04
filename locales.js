@@ -129,7 +129,7 @@ Resultados|Results|Résultats|Risultati|Ergebnisse|Quj ta'mey|Teith i deliach
 Fin de partida|Game over|Fin de partie|Partita terminata|Spiel vorbei|rIntaH Quj|Teliad meth
 Récords|High scores|Meilleurs scores|Record|Bestenliste|batlh Qap|Aglarath
 Versión en desarrollo|In development|Version en développement|Versione in sviluppo|In Entwicklung|Quj luchenmoHtaH|Teliad echad
-Elige tu plataforma para abrir la descarga en Google Drive.|Choose your platform to open the download in Google Drive.|Choisissez votre plateforme pour ouvrir le téléchargement dans Google Drive.|Scegli la tua piattaforma per aprire il download su Google Drive.|Wähle deine Plattform, um den Download in Google Drive zu öffnen.|pat yIwIv. Google DriveDaq Quj yISuq.|Chilio i bad a chabo i deliach vi Google Drive.
+Elige tu plataforma para abrir la descarga en Proton Drive.|Choose your platform to open the download in Proton Drive.|Choisissez votre plateforme pour ouvrir le téléchargement dans Proton Drive.|Scegli la tua piattaforma per aprire il download su Proton Drive.|Wähle deine Plattform, um den Download in Proton Drive zu öffnen.|pat yIwIv. Proton DriveDaq Quj yISuq.|Chilio i bad a chabo i deliach vi Proton Drive.
 Descargar para Windows|Download for Windows|Télécharger pour Windows|Scarica per Windows|Für Windows herunterladen|WindowsvaD Quj yISuq|Cabo an Windows
 Descargar para Android|Download for Android|Télécharger pour Android|Scarica per Android|Für Android herunterladen|AndroidvaD Quj yISuq|Cabo an Android
 Controles de teclado|Keyboard controls|Commandes clavier|Comandi da tastiera|Tastatursteuerung|leQmey SeHmeH|Tewith i baid
