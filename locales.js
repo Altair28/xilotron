@@ -9,7 +9,7 @@ El juego|The game|Le jeu|Il gioco|Das Spiel|Quj|I deliach
 La película|The film|Le film|Il film|Der Film|much|I narn
 Música|Music|Musique|Musica|Musik|QoQ|Lind
 Idioma de la web|Website language|Langue du site|Lingua del sito|Sprache der Website|Daq Hol|Lam i deith
-Prealfa v0.19|Pre-alpha v0.19|Pré-alpha v0.19|Pre-alpha v0.19|Vorabversion v0.19|wa'DIch pat v0.19|Eriath v0.19
+Prealfa v0.20|Pre-alpha v0.20|Pré-alpha v0.20|Pre-alpha v0.20|Vorabversion v0.20|wa'DIch pat v0.20|Eriath v0.20
 Arcade espacial|Space arcade game|Arcade spatial|Arcade spaziale|Weltraum-Arcade|logh Quj|Teliach menel
 Cruza el espacio enemigo.|Cross enemy space.|Traversez l’espace ennemi.|Attraversa lo spazio nemico.|Durchquere feindlichen Raum.|jagh logh yIvegh.|Trevo ’wath in gŷd.
 Abre paso a través de su flota.|Fight your way through their fleet.|Frayez-vous un chemin à travers sa flotte.|Fatti strada attraverso la flotta nemica.|Kämpfe dich durch die feindliche Flotte.|jagh yo' yIghoS 'ej yISuv.|Dago trî i chuith in gŷd.
@@ -128,6 +128,7 @@ Victoria contra un superjefe|Superboss victory|Victoire contre un superboss|Vitt
 Resultados|Results|Résultats|Risultati|Ergebnisse|Quj ta'mey|Teith i deliach
 Fin de partida|Game over|Fin de partie|Partita terminata|Spiel vorbei|rIntaH Quj|Teliad meth
 Récords|High scores|Meilleurs scores|Record|Bestenliste|batlh Qap|Aglarath
+Notas de actualización|Patch notes|Notes de mise à jour|Note di aggiornamento|Patchnotizen|choHmey QIn|Teith i Choliath
 Versión en desarrollo|In development|Version en développement|Versione in sviluppo|In Entwicklung|Quj luchenmoHtaH|Teliad echad
 Elige tu plataforma para abrir la descarga en Proton Drive.|Choose your platform to open the download in Proton Drive.|Choisissez votre plateforme pour ouvrir le téléchargement dans Proton Drive.|Scegli la tua piattaforma per aprire il download su Proton Drive.|Wähle deine Plattform, um den Download in Proton Drive zu öffnen.|pat yIwIv. Proton DriveDaq Quj yISuq.|Chilio i bad a chabo i deliach vi Proton Drive.
 Descargar para Windows|Download for Windows|Télécharger pour Windows|Scarica per Windows|Für Windows herunterladen|WindowsvaD Quj yISuq|Cabo an Windows
