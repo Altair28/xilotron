@@ -10,6 +10,9 @@ La película|The film|Le film|Il film|Der Film|much|I narn
 Música|Music|Musique|Musica|Musik|QoQ|Lind
 Idioma de la web|Website language|Langue du site|Lingua del sito|Sprache der Website|Daq Hol|Lam i deith
 Prealfa v0.20|Pre-alpha v0.20|Pré-alpha v0.20|Pre-alpha v0.20|Vorabversion v0.20|wa'DIch pat v0.20|Eriath v0.20
+Prealfa v0.21|Pre-alpha v0.21|Pré-alpha v0.21|Pre-alpha v0.21|Vorabversion v0.21|wa'DIch pat v0.21|Eriath v0.21
+Corregido el bloqueo al pulsar Jugar.|Fixed the freeze when pressing Play.|Blocage corrigé en appuyant sur Jouer.|Risolto il blocco quando si preme Gioca.|Hänger beim Drücken von Spielen behoben.|Quj leQ lu'uyDI', mevbe' Quj.|Prestanneth ir mathog Telia, echannen.
+En Windows y Android, la partida vuelve a arrancar desde el menú.|On Windows and Android, the game now starts from the menu again.|Sous Windows et Android, la partie démarre de nouveau depuis le menu.|Su Windows e Android, la partita si avvia di nuovo dal menu.|Unter Windows und Android startet das Spiel wieder aus dem Menü.|Windows Android jeDaq DuHmeyvo' Quj taghqa'laH.|Vi Windows ac Android, eria i deliach ad o i gilith.
 Arcade espacial|Space arcade game|Arcade spatial|Arcade spaziale|Weltraum-Arcade|logh Quj|Teliach menel
 Cruza el espacio enemigo.|Cross enemy space.|Traversez l’espace ennemi.|Attraversa lo spazio nemico.|Durchquere feindlichen Raum.|jagh logh yIvegh.|Trevo ’wath in gŷd.
 Abre paso a través de su flota.|Fight your way through their fleet.|Frayez-vous un chemin à travers sa flotte.|Fatti strada attraverso la flotta nemica.|Kämpfe dich durch die feindliche Flotte.|jagh yo' yIghoS 'ej yISuv.|Dago trî i chuith in gŷd.
