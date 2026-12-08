@@ -130,6 +130,7 @@ Escuchar el tema del menú|Listen to the menu theme|Écouter le thème du menu|A
 Modo de música|Music mode|Mode musical|Modalità musicale|Musikmodus|QoQ DuH|Cilith lind
 Descargar|Download|Télécharger|Scarica|Herunterladen|yISuq|Cabo
 Autor original:|Original author:|Auteur d’origine :|Autore originale:|Originalurheber:|qonwI' wa'DIch:|Bennethor eden:
+Letra:|Lyrics:|Paroles :|Testo:|Liedtext:|bom mu'mey:|Pith i linnod:
 Cover de Suno|Cover by Suno|Reprise par Suno|Cover di Suno|Cover von Suno|Suno QoQ chenqa'moH|Lind adchant o Suno
 Menú y partida|Menu and gameplay|Menu et partie|Menu e partita|Menü und Spiel|DuHmey Quj je|Cilith a deliach
 Fase 1|Stage 1|Niveau 1|Fase 1|Level 1|mIch wa'|Rann 1
@@ -141,6 +142,7 @@ Dreadnought y Engendro Biomecánico|Dreadnought and Biomechanical Spawn|Dreadnou
 Géminis del Vacío|Twins of the Void|Gémeaux du Vide|Gemelli del Vuoto|Zwillinge der Leere|logh chang'eng|Gwanûn i Gú
 Victoria contra un superjefe|Superboss victory|Victoire contre un superboss|Vittoria contro un superboss|Sieg gegen einen Superboss|jagh pIn yay|Tûr nan hîr goth
 Resultados|Results|Résultats|Risultati|Ergebnisse|Quj ta'mey|Teith i deliach
+Créditos|Credits|Générique|Titoli di coda|Abspann|chavwI' pongmey|Eneth i garthannen
 Fin de partida|Game over|Fin de partie|Partita terminata|Spiel vorbei|rIntaH Quj|Teliad meth
 Récords|High scores|Meilleurs scores|Record|Bestenliste|batlh Qap|Aglarath
 Interceptor Esmeralda.|Emerald Interceptor.|Intercepteur Émeraude.|Intercettore Smeraldo.|Smaragd-Abfangjäger.|SuDbogh HIv Duj.|Cair maeth Edhelgalen.

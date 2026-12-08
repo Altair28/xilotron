@@ -84,9 +84,11 @@ function selectMusicMode(nextMode) {
   const track = playlist[trackIndex]?.dataset.track;
   const wasPlaying = !player.paused && !player.ended;
   mode = nextMode;
-  const isChiquito = mode === "chiquito";
-  playlist = allTracks.filter((button) => (button.dataset.variant === "chiquito") === isChiquito);
-  for (const group of trackGroups) group.hidden = group.hasAttribute("data-chiquito-group") !== isChiquito;
+  for (const group of trackGroups) {
+    const groupMode = group.dataset.musicMode;
+    group.hidden = groupMode ? groupMode !== mode : mode === "chiquito";
+  }
+  playlist = allTracks.filter((button) => !button.closest(".track-group").hidden);
   for (const input of modeInputs) input.checked = input.value === mode;
   updateTrackDownloads();
   selectTrack(Math.max(0, playlist.findIndex((button) => button.dataset.track === track)), wasPlaying);
