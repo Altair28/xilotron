@@ -425,6 +425,7 @@ html[lang="tlh"] .eyebrow { text-transform: none; letter-spacing: .12em; }
 }
 
 .game-trailer { padding-bottom: clamp(3.5rem, 8vw, 7.25rem); }
+.game-trailer > section + section { margin-top: clamp(1.75rem, 4vw, 3.5rem); }
 .game-trailer-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .55rem 1rem; border-top: 1px solid var(--line); padding-block: 1.2rem; }
 .game-trailer-heading h2 { font-size: clamp(1.65rem, 3vw, 2.5rem); letter-spacing: -.04em; }
 .game-trailer-heading p { color: var(--muted); }

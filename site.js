@@ -8,7 +8,8 @@ if ("ResizeObserver" in window) {
 }
 
 const player = document.querySelector("#ost-player");
-const gameTrailer = document.querySelector("#game-trailer-player");
+const gameTrailers = document.querySelectorAll(".game-trailer video");
+const mediaPlayers = [player, ...gameTrailers];
 const library = document.querySelector(".album-library");
 const allTracks = [...library.querySelectorAll("[data-track]")];
 const modeInputs = library.querySelectorAll("[name=music-mode]");
@@ -162,8 +163,13 @@ player.addEventListener("playing", () => {
   playerPanel.classList.add("is-playing");
   setPlayerNotice("");
 });
-player.addEventListener("play", () => gameTrailer.pause());
-gameTrailer.addEventListener("play", () => player.pause());
+for (const media of mediaPlayers) {
+  media.addEventListener("play", () => {
+    for (const other of mediaPlayers) {
+      if (other !== media) other.pause();
+    }
+  });
+}
 player.addEventListener("pause", () => playerPanel.classList.remove("is-playing"));
 player.addEventListener("error", () => {
   playerPanel.classList.remove("is-playing");
@@ -286,8 +292,7 @@ if (isAndroid || isAppleMobile) {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       teaserOpener = link;
-      player.pause();
-      gameTrailer.pause();
+      for (const media of mediaPlayers) media.pause();
       const video = document.createElement("iframe");
       video.title = translateText("Teaser de Xilotrón: The Movie en YouTube");
       video.src = "https://www.youtube-nocookie.com/embed/yKz9unEsVpo?autoplay=1";
