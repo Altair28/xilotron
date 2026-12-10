@@ -11,7 +11,8 @@ Música|Music|Musique|Musica|Musik|QoQ|Lind
 Idioma de la web|Website language|Langue du site|Lingua del sito|Sprache der Website|Daq Hol|Lam i deith
 Prealfa v0.20|Pre-alpha v0.20|Pré-alpha v0.20|Pre-alpha v0.20|Vorabversion v0.20|wa'DIch pat v0.20|Eriath v0.20
 Alpha v0.1|Alpha v0.1|Alpha v0.1|Alpha v0.1|Alpha v0.1|Alpha v0.1|Alpha v0.1
-Descargar Alfa v0.1|Download Alpha v0.1|Télécharger l’alpha v0.1|Scarica l’alfa v0.1|Alpha v0.1 herunterladen|Alpha v0.1 yISuq|Cabo Alpha v0.1
+Alpha v0.2|Alpha v0.2|Alpha v0.2|Alpha v0.2|Alpha v0.2|Alpha v0.2|Alpha v0.2
+Descargar Alfa v0.2|Download Alpha v0.2|Télécharger l’alpha v0.2|Scarica l’alfa v0.2|Alpha v0.2 herunterladen|Alpha v0.2 yISuq|Cabo Alpha v0.2
 Fase 5|Stage 5|Niveau 5|Fase 5|Level 5|mIch vagh|Rann 5
 Ya puedes jugar la fase 5 en el planeta Vharak.|Stage 5 on Vharak is now playable.|Le niveau 5 sur Vharak est jouable.|La fase 5 su Vharak è giocabile.|Level 5 auf Vharak ist jetzt spielbar.|VharakDaq mIch vagh DaQujlaH.|Teliach rann leben vi Vharak.
 Enfréntate a nuevos tipos de enemigos y llega hasta el Coloso de Vharak, el jefe final del juego.|Face new enemies and reach the Colossus of Vharak, the final boss.|Affrontez de nouveaux ennemis et atteignez le Colosse de Vharak, le boss final.|Affronta nuovi nemici e raggiungi il Colosso di Vharak, il boss finale.|Kämpfe gegen neue Gegner und erreiche den Koloss von Vharak, den Endboss.|jaghpu' chu' tISuv 'ej Vharak qoq tIn, jagh pIn Qav, yISIch.|Maetho nan gŷd edain a bado nan Goloss Vharak, hîr vedui.
@@ -142,6 +143,7 @@ Fase 4|Stage 4|Niveau 4|Fase 4|Level 4|mIch loS|Rann 4
 Superjefes|Superbosses|Superboss|Superboss|Superbosse|jagh pInpu'|Heruin goth
 Dreadnought y Engendro Biomecánico|Dreadnought and Biomechanical Spawn|Dreadnought et l’Engeance biomécanique|Dreadnought e Stirpe biomeccanica|Dreadnought und Biomechanische Brut|Dreadnought yInbogh qoq je|Dreadnought a Rach Garn
 Géminis del Vacío|Twins of the Void|Gémeaux du Vide|Gemelli del Vuoto|Zwillinge der Leere|logh chang'eng|Gwanûn i Gú
+Coloso de Vharak|Colossus of Vharak|Colosse de Vharak|Colosso di Vharak|Koloss von Vharak|Vharak qoq tIn|Goloss Vharak
 Victoria contra un superjefe|Superboss victory|Victoire contre un superboss|Vittoria contro un superboss|Sieg gegen einen Superboss|jagh pIn yay|Tûr nan hîr goth
 Resultados|Results|Résultats|Risultati|Ergebnisse|Quj ta'mey|Teith i deliach
 Créditos|Credits|Générique|Titoli di coda|Abspann|chavwI' pongmey|Eneth i garthannen
@@ -171,6 +173,7 @@ Los nombres, imágenes, voces, marcas y obras de terceros pertenecen a sus respe
 Si algún titular de derechos considera que determinado contenido vulnera sus derechos, puede ponerse en contacto con el responsable del proyecto en la dirección de correo electrónico|If a rights holder believes that any content infringes their rights, they may contact the person responsible for the project by email at|Si un titulaire de droits estime qu’un contenu porte atteinte à ses droits, il peut contacter la personne responsable du projet par e-mail à l’adresse|Se un titolare di diritti ritiene che un contenuto violi i suoi diritti, può contattare il responsabile del progetto all’indirizzo e-mail|Wenn ein Rechteinhaber der Ansicht ist, dass ein Inhalt seine Rechte verletzt, kann er sich per E-Mail an die für das Projekt verantwortliche Person wenden, unter|DIb ghajwI' DIb bIv 'op De' 'e' Qubchugh, Qu' vu'wI'vaD QIn ngeHlaH, QIn QuvDaq|Pe hîr i chûn thela i nadad ritha i chûn dîn, plena i benn i waith na dennas
 para solicitar su revisión o retirada.|to request that the content be reviewed or removed.|pour demander l’examen ou le retrait du contenu.|per richiederne la revisione o la rimozione.|um eine Überprüfung oder Entfernung des Inhalts zu beantragen.|De' pojlu' pagh teqlu' 'e' tlhobmeH.|an beded a tirith egor leithiath i nadad.
 Notas de actualización|Patch notes|Notes de mise à jour|Note di aggiornamento|Patchnotizen|choHmey QIn|Teith i Choliath
+El Coloso de Vharak ya tiene su propia banda sonora|The Colossus of Vharak now has its own soundtrack|Le Colosse de Vharak a désormais sa propre bande-son|Il Colosso di Vharak ora ha una colonna sonora tutta sua|Der Koloss von Vharak hat jetzt seinen eigenen Soundtrack|DaH QoQDaj ghaj Vharak qoq tIn'e'|Si gâr i Goloss Vharak lind în
 Versión en desarrollo|In development|Version en développement|Versione in sviluppo|In Entwicklung|Quj luchenmoHtaH|Teliad echad
 Elige tu plataforma para abrir la descarga en Proton Drive.|Choose your platform to open the download in Proton Drive.|Choisissez votre plateforme pour ouvrir le téléchargement dans Proton Drive.|Scegli la tua piattaforma per aprire il download su Proton Drive.|Wähle deine Plattform, um den Download in Proton Drive zu öffnen.|pat yIwIv. Proton DriveDaq Quj yISuq.|Chilio i bad a chabo i deliach vi Proton Drive.
 Descargar para Windows|Download for Windows|Télécharger pour Windows|Scarica per Windows|Für Windows herunterladen|WindowsvaD Quj yISuq|Cabo an Windows
