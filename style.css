@@ -419,10 +419,9 @@ html[lang="tlh"] .eyebrow { text-transform: none; letter-spacing: .12em; }
   .nav-links a { font-size: .89rem; padding-block: .2rem; }
   .nav-release { font-size: .78rem; padding-inline: .45rem; }
 }
-.nav-release-compact { display: none; }
 @media (max-width: 520px) {
-  .nav-release-full { display: none; }
-  .nav-release-compact { display: inline; }
+  .nav-release { grid-column: 1 / -1; justify-self: stretch; text-align: center; }
+  .nav-links { grid-column: 1 / -1; grid-row: 3; }
 }
 
 .game-trailer { padding-bottom: clamp(3.5rem, 8vw, 7.25rem); }

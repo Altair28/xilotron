@@ -11,6 +11,7 @@ Música|Music|Musique|Musica|Musik|QoQ|Lind
 Idioma de la web|Website language|Langue du site|Lingua del sito|Sprache der Website|Daq Hol|Lam i deith
 Prealfa v0.20|Pre-alpha v0.20|Pré-alpha v0.20|Pre-alpha v0.20|Vorabversion v0.20|wa'DIch pat v0.20|Eriath v0.20
 Alpha v0.1|Alpha v0.1|Alpha v0.1|Alpha v0.1|Alpha v0.1|Alpha v0.1|Alpha v0.1
+Descargar Alfa v0.1|Download Alpha v0.1|Télécharger l’alpha v0.1|Scarica l’alfa v0.1|Alpha v0.1 herunterladen|Alpha v0.1 yISuq|Cabo Alpha v0.1
 Fase 5|Stage 5|Niveau 5|Fase 5|Level 5|mIch vagh|Rann 5
 Ya puedes jugar la fase 5 en el planeta Vharak.|Stage 5 on Vharak is now playable.|Le niveau 5 sur Vharak est jouable.|La fase 5 su Vharak è giocabile.|Level 5 auf Vharak ist jetzt spielbar.|VharakDaq mIch vagh DaQujlaH.|Teliach rann leben vi Vharak.
 Enfréntate a nuevos tipos de enemigos y llega hasta el Coloso de Vharak, el jefe final del juego.|Face new enemies and reach the Colossus of Vharak, the final boss.|Affrontez de nouveaux ennemis et atteignez le Colosse de Vharak, le boss final.|Affronta nuovi nemici e raggiungi il Colosso di Vharak, il boss finale.|Kämpfe gegen neue Gegner und erreiche den Koloss von Vharak, den Endboss.|jaghpu' chu' tISuv 'ej Vharak qoq tIn, jagh pIn Qav, yISIch.|Maetho nan gŷd edain a bado nan Goloss Vharak, hîr vedui.
