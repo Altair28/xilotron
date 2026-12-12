@@ -76,7 +76,6 @@ h2 em { color: var(--accent); font-style: normal; }
 .gallery-heading p { color: var(--muted); }
 .gallery-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1rem; }
 .shot { min-width: 0; display: grid; grid-column: span 2; grid-template-rows: 1fr auto; overflow: hidden; background: var(--panel); border: 1px solid var(--line); border-radius: .38rem; }
-.featured { grid-column: span 4; grid-row: span 2; }
 .shot a { display: grid; align-items: center; overflow: hidden; background: #05050c; }
 .shot a:focus-visible { outline-offset: -4px; z-index: 1; }
 .shot img { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain; transition: filter .2s ease; }
@@ -131,7 +130,7 @@ kbd { font: .875rem/1.35 ui-monospace, monospace; color: var(--text); padding: .
   .intro, .release { gap: 1.5rem 2rem; }
   .gallery-grid { grid-template-columns: 1fr 1fr; }
   .shot { grid-column: auto; }
-  .featured, .shot:last-child { grid-column: span 2; grid-row: auto; }
+  .shot:last-child { grid-column: span 2; grid-row: auto; }
 }
 @media (max-width: 640px) {
   .shell { width: calc(100% - 2rem); }
@@ -144,7 +143,7 @@ kbd { font: .875rem/1.35 ui-monospace, monospace; color: var(--text); padding: .
   .actions { margin-top: 1.35rem; }
   .gallery-heading { display: grid; gap: .3rem; }
   .intro, .gallery-grid, .release { grid-template-columns: 1fr; }
-  .featured, .shot:last-child { grid-column: auto; }
+  .shot:last-child { grid-column: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
   .shot img { transition: none; }
@@ -158,7 +157,7 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-height, 100px
 .nav-links a[aria-current="location"] { color: var(--accent); }
 .hero { overflow: hidden; }
 .hero-art, .hero-light { position: absolute; inset: 0; pointer-events: none; }
-.hero-art { z-index: -3; background: url("media/portada.webp") center 51% / cover no-repeat; transform: translate3d(0,var(--hero-shift, 0px),0) scale(1.035); }
+.hero-art { z-index: -3; background: url("media/arte-alpha-escuadrones.webp") center 51% / cover no-repeat; transform: translate3d(0,var(--hero-shift, 0px),0) scale(1.035); }
 .hero-light { z-index: -2; background: radial-gradient(ellipse at 76% 45%, #a84df54d, transparent 42%); mix-blend-mode: screen; animation: breathe 8s ease-in-out infinite alternate; }
 .hero::before { z-index: -1; }
 .hero-body > * { animation: arrive .65s both; }
@@ -381,7 +380,7 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-height, 100px
 .world-copy a { pointer-events: auto; }
 .world-image:focus-visible, .album-cover a:focus-visible { outline-offset: -5px; }
 .world-fleet img { object-position: 58% center; }
-.world-kronos img { object-position: 68% center; }
+.world-vharak img, .world-engendro img, .world-geminis img { object-position: 68% center; }
 .image-viewer { width: min(1480px, calc(100% - 2rem)); max-width: none; max-height: calc(100dvh - 2rem); margin: auto; padding: 0; border: 1px solid #56506d; border-radius: .55rem; background: #0e0d18; color: var(--text); overscroll-behavior: contain; }
 .image-viewer::backdrop { backdrop-filter: blur(8px); background: #07060df0; }
 .image-viewer-panel { padding: .8rem; }

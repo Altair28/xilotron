@@ -7,8 +7,8 @@
   <meta name="description" content="Xilotrón, el arcade espacial de Alucine Soft. Explora los sectores, descubre la película ficticia y escucha la banda sonora completa en Chiptune y Epic.">
   <meta name="theme-color" content="#0a0a12">
   <link rel="icon" href="media/nave.webp" type="image/webp">
-  <link rel="preload" href="media/portada.webp" as="image">
-  <link rel="stylesheet" href="style.css?v=trailers-alpha">
+  <link rel="preload" href="media/arte-alpha-escuadrones.webp" as="image">
+  <link rel="stylesheet" href="style.css?v=galeria-alpha">
 </head>
 <body>
   <div id="inicio" tabindex="-1"></div>
@@ -101,7 +101,7 @@
           <figcaption><strong>Batalla espacial</strong></figcaption>
         </figure>
         <article class="world world-corridor">
-          <a class="world-image image-zoom" href="media/arte-corredor.webp" aria-label="Ampliar la ilustración del corredor alienígena"><img src="media/arte-corredor.webp" alt="Un caza azul entra en un corredor biomecánico con grandes colmillos metálicos." loading="lazy" width="1672" height="941"></a>
+          <a class="world-image image-zoom" href="media/arte-alpha-corredor.webp" aria-label="Ampliar la ilustración del corredor alienígena"><img src="media/arte-alpha-corredor.webp" alt="Un caza azul entra en un corredor biomecánico con grandes colmillos metálicos." loading="lazy" width="1672" height="941"></a>
           <div class="world-copy">
             <h3>Corredor<br>alienígena</h3>
             <p>Entra por las fauces de la nave y esquiva los ataques entre paredes biomecánicas.</p>
@@ -109,7 +109,7 @@
           </div>
         </article>
         <article class="world world-boss">
-          <a class="world-image image-zoom" href="media/arte-dreadnought.webp" aria-label="Ampliar la ilustración de Dreadnought"><img src="media/arte-dreadnought.webp" alt="Dreadnought y sus satélites se alzan sobre un planeta naranja." loading="lazy" width="1672" height="941"></a>
+          <a class="world-image image-zoom" href="media/arte-alpha-dreadnought.webp" aria-label="Ampliar la ilustración de Dreadnought"><img src="media/arte-alpha-dreadnought.webp" alt="Dreadnought y sus satélites se alzan sobre un planeta naranja." loading="lazy" width="1672" height="941"></a>
           <div class="world-copy">
             <h3>Dreadnought</h3>
             <p>Una fortaleza en órbita, protegida por satélites y esferas de plasma.</p>
@@ -117,19 +117,35 @@
           </div>
         </article>
         <article class="world world-fleet">
-          <a class="world-image image-zoom" href="media/arte-escuadrones.webp" aria-label="Ampliar la ilustración de los escuadrones"><img src="media/arte-escuadrones.webp" alt="Una formación de cazas verdes se recorta ante una nebulosa azul y violeta." loading="lazy" width="1672" height="941"></a>
+          <a class="world-image image-zoom" href="media/arte-alpha-escuadrones.webp" aria-label="Ampliar la ilustración de los escuadrones"><img src="media/arte-alpha-escuadrones.webp" alt="Una formación de cazas verdes se recorta ante una nebulosa azul y violeta." loading="lazy" width="1672" height="941"></a>
           <div class="world-copy">
             <h3>Escuadrones</h3>
             <p>Una formación de cazas hostiles sale al encuentro de la nave.</p>
             <a href="#captura-escuadrones">Ver captura de la oleada</a>
           </div>
         </article>
-        <article class="world world-kronos">
-          <a class="world-image image-zoom" href="media/arte-kronos.webp" aria-label="Ampliar la ilustración de Titán Kronos"><img src="media/arte-kronos.webp" alt="Un robot colosal rodeado de energía violeta domina la órbita." loading="lazy" width="1672" height="941"></a>
+        <article class="world world-engendro">
+          <a class="world-image image-zoom" href="media/arte-alpha-engendro.webp"><img src="media/arte-alpha-engendro.webp" alt="Engendro Biomecánico" loading="lazy" width="1672" height="941"></a>
           <div class="world-copy">
-            <h3>Titán Kronos</h3>
-            <p>Un superjefe con escudo y drones que protegen sus puntos débiles.</p>
-            <a href="#captura-kronos">Ver captura de Kronos</a>
+            <h3>Engendro Biomecánico</h3>
+            <p>Una serpiente mecánica se enrosca sobre el planeta.</p>
+            <a href="#captura-engendro">Ver captura del combate</a>
+          </div>
+        </article>
+        <article class="world world-geminis">
+          <a class="world-image image-zoom" href="media/arte-alpha-geminis.webp"><img src="media/arte-alpha-geminis.webp" alt="Géminis del Vacío" loading="lazy" width="1672" height="941"></a>
+          <div class="world-copy">
+            <h3>Géminis del Vacío</h3>
+            <p>Dos mitades concentran su energía en un solo rayo.</p>
+            <a href="#captura-geminis">Ver captura del combate</a>
+          </div>
+        </article>
+        <article class="world world-vharak">
+          <a class="world-image image-zoom" href="media/arte-alpha-vharak.webp"><img src="media/arte-alpha-vharak.webp" alt="Coloso de Vharak" loading="lazy" width="1672" height="941"></a>
+          <div class="world-copy">
+            <h3>Coloso de Vharak</h3>
+            <p>Sobrevuela las ruinas de Vharak y esquiva el chorro de plasma.</p>
+            <a href="#captura-vharak">Ver captura del combate</a>
           </div>
         </article>
       </div>
@@ -138,29 +154,41 @@
     <section id="capturas" class="shell gallery" aria-labelledby="galeria">
       <div class="gallery-heading"><h2 id="galeria">Capturas del juego</h2><p>Demo de Xilotrón</p></div>
       <div class="gallery-grid" data-gallery>
-        <figure class="shot featured" id="captura-escuadrones">
-          <a class="image-zoom" href="media/escuadrones.webp" aria-label="Ampliar captura de las oleadas en el espacio"><img src="media/escuadrones.webp" alt="La nave del jugador dispara contra una formación enemiga en el espacio." width="1600" height="900" loading="lazy"></a>
-          <figcaption><strong>Espacio profundo</strong><span>Oleadas enemigas y mejoras de armamento</span></figcaption>
+        <figure class="shot" id="captura-escuadrones">
+          <a class="image-zoom" href="media/juego-alpha-escuadrones.webp"><img src="media/juego-alpha-escuadrones.webp" alt="Escuadrones" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Escuadrones</strong></figcaption>
+        </figure>
+        <figure class="shot" id="captura-asteroides">
+          <a class="image-zoom" href="media/juego-alpha-asteroides.webp"><img src="media/juego-alpha-asteroides.webp" alt="Campo de asteroides" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Campo de asteroides</strong></figcaption>
+        </figure>
+        <figure class="shot" id="captura-anillo">
+          <a class="image-zoom" href="media/juego-alpha-anillo.webp"><img src="media/juego-alpha-anillo.webp" alt="Anillo orbital" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Anillo orbital</strong></figcaption>
         </figure>
         <figure class="shot" id="captura-corredor">
-          <a class="image-zoom" href="media/corredor-juego.webp" aria-label="Ampliar captura del corredor alienígena"><img src="media/corredor-juego.webp" alt="La nave maniobra por el interior de un corredor biomecánico." width="1600" height="900" loading="lazy"></a>
-          <figcaption><strong>Corredor alienígena</strong><span>Combate en espacios estrechos</span></figcaption>
+          <a class="image-zoom" href="media/juego-alpha-corredor.webp"><img src="media/juego-alpha-corredor.webp" alt="Corredor alienígena" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Corredor alienígena</strong></figcaption>
         </figure>
         <figure class="shot" id="captura-dreadnought">
-          <a class="image-zoom" href="media/dreadnought.webp" aria-label="Ampliar captura del combate contra Dreadnought"><img src="media/dreadnought.webp" alt="Dreadnought ocupa el lado derecho de la pantalla durante un combate." width="1600" height="900" loading="lazy"></a>
-          <figcaption><strong>Dreadnought</strong><span>Satélites en órbita y esferas de plasma</span></figcaption>
+          <a class="image-zoom" href="media/juego-alpha-dreadnought.webp"><img src="media/juego-alpha-dreadnought.webp" alt="Dreadnought" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Dreadnought</strong></figcaption>
         </figure>
-        <figure class="shot">
-          <a class="image-zoom" href="media/arsenal.webp"><img src="media/arsenal.webp" alt="Un caza con el armamento mejorado dispara en el espacio." width="1600" height="900" loading="lazy"></a>
-          <figcaption><strong>Arsenal pesado</strong><span>Mejoras y fuego múltiple</span></figcaption>
+        <figure class="shot" id="captura-engendro">
+          <a class="image-zoom" href="media/juego-alpha-engendro.webp"><img src="media/juego-alpha-engendro.webp" alt="Engendro Biomecánico" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Engendro Biomecánico</strong></figcaption>
         </figure>
-        <figure class="shot">
-          <a class="image-zoom" href="media/engendro.webp"><img src="media/engendro.webp" alt="El Engendro Biomecánico combate al caza del jugador." width="1600" height="900" loading="lazy"></a>
-          <figcaption><strong>Engendro Biomecánico</strong><span>Pinzas articuladas y ataques de plasma</span></figcaption>
+        <figure class="shot" id="captura-geminis">
+          <a class="image-zoom" href="media/juego-alpha-geminis.webp"><img src="media/juego-alpha-geminis.webp" alt="Géminis del Vacío" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Géminis del Vacío</strong></figcaption>
+        </figure>
+        <figure class="shot" id="captura-vharak">
+          <a class="image-zoom" href="media/juego-alpha-vharak.webp"><img src="media/juego-alpha-vharak.webp" alt="Coloso de Vharak" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Coloso de Vharak</strong></figcaption>
         </figure>
         <figure class="shot" id="captura-kronos">
-          <a class="image-zoom" href="media/kronos-juego.webp"><img src="media/kronos-juego.webp" alt="La nave del jugador lucha contra Titán Kronos." width="1600" height="900" loading="lazy"></a>
-          <figcaption><strong>Titán Kronos</strong><span>Escudo y drones</span></figcaption>
+          <a class="image-zoom" href="media/juego-alpha-kronos.webp"><img src="media/juego-alpha-kronos.webp" alt="Titán Kronos" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Titán Kronos</strong></figcaption>
         </figure>
       </div>
     </section>
@@ -227,7 +255,7 @@
         <div class="album">
           <div class="album-player">
             <div class="album-cover">
-              <a class="image-zoom" href="media/arte-banda-sonora.webp"><img src="media/arte-banda-sonora.webp" alt="Ilustración de la banda sonora con un caza frente a un portal orbital" width="1024" height="1024" loading="lazy"></a>
+              <a class="image-zoom" href="media/arte-alpha-geminis.webp"><img src="media/arte-alpha-geminis.webp" alt="Géminis del Vacío" width="1672" height="941" loading="lazy"></a>
               <div class="album-caption"><span>XILOTRÓN</span><span>Banda sonora original</span></div>
             </div>
             <div class="player-console">
@@ -483,7 +511,7 @@
     <div class="teaser-player"></div>
     <a class="youtube-link" href="https://www.youtube.com/watch?v=yKz9unEsVpo" target="_blank" rel="noopener">Ver directamente en YouTube</a>
   </dialog>
-  <script src="locales.js?v=alpha-v0.2" defer></script>
+  <script src="locales.js?v=galeria-alpha" defer></script>
   <script src="site.js?v=trailers-alpha" defer></script>
 </body>
 </html>
