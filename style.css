@@ -430,3 +430,11 @@ html[lang="tlh"] .eyebrow { text-transform: none; letter-spacing: .12em; }
 .game-trailer-heading p { color: var(--muted); }
 .game-trailer-heading p span { margin-inline: .2rem; }
 .game-trailer video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #07060c; border: 1px solid var(--line); border-radius: .55rem; box-shadow: 0 20px 50px #02010665; }
+
+.xr-layout { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1fr); align-items: center; gap: clamp(1.25rem, 5vw, 4rem); }
+.xr-illustration { display: block; border: 1px solid var(--line); border-radius: .65rem; overflow: hidden; }
+.xr-illustration img { display: block; width: 100%; height: auto; }
+.xr-layout li + li { margin-top: .75rem; }
+@media (max-width: 700px) {
+  .xr-layout { grid-template-columns: 1fr; }
+}

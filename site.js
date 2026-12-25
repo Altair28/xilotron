@@ -33,6 +33,7 @@ function setPlayerNotice(message) {
 }
 
 function trackFilename(button) {
+  if (button.dataset.file) return button.dataset.file;
   return button.dataset.track + "-" + (button.dataset.variant || mode) + ".mp3";
 }
 

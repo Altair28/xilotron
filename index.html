@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#0a0a12">
   <link rel="icon" href="media/nave.webp" type="image/webp">
   <link rel="preload" href="media/arte-alpha-escuadrones.webp" as="image">
-  <link rel="stylesheet" href="style.css?v=galeria-alpha">
+  <link rel="stylesheet" href="style.css?v=beta-v0.5">
 </head>
 <body>
   <div id="inicio" tabindex="-1"></div>
@@ -20,11 +20,12 @@
         <a href="#juego">El juego</a>
         <a href="#pelicula">La película</a>
         <a href="#musica">Música</a>
+        <a href="#xr">Xilotrón XR</a>
         <a href="#notas-actualizacion">Notas de actualización</a>
         <a href="#aviso-legal">Aviso legal</a>
       </div>
       <div class="nav-tools">
-        <a class="nav-release" href="#version">Descargar Alfa v0.4.0</a>
+        <a class="nav-release" href="#version">Descargar Beta v0.5</a>
         <label class="site-language" hidden>
           <span>Idioma de la web</span>
           <select id="site-language" aria-label="Idioma de la web">
@@ -344,6 +345,10 @@
                   <button type="button" data-track="record">Récords</button>
                   <small class="track-credit"><span>Autor original:</span> Suno</small>
                 </li>
+                <li>
+                  <button type="button" data-track="desenlace" data-file="desenlace.mp3">Música del desenlace</button>
+                  <small class="track-credit"><span>Autor original:</span> Suno</small>
+                </li>
               </ul>
             </section>
             <section class="track-group" data-music-mode="epic" aria-labelledby="pistas-creditos" hidden>
@@ -420,6 +425,10 @@
                   <button type="button" data-track="record" data-variant="chiquito">Récords</button>
                   <small class="track-credit"><span>Autor original:</span> Suno</small>
                 </li>
+                <li>
+                  <button type="button" data-track="desenlace" data-variant="chiquito" data-file="desenlace.mp3">Música del desenlace</button>
+                  <small class="track-credit"><span>Autor original:</span> Suno</small>
+                </li>
               </ul>
             </section>
           </div>
@@ -427,12 +436,8 @@
       </div>
     </section>
     <section id="version" class="shell section release" aria-labelledby="prealfa">
-      <div><p class="eyebrow">Versión en desarrollo</p><h2 id="prealfa">Alfa v0.4.0</h2>
-        <p class="release-copy">Elige tu plataforma para abrir la descarga en Proton Drive.</p>
-        <div class="actions release-downloads">
-          <a class="button primary" href="https://drive.proton.me/urls/DP3SPJ17JM#LZjlKxkqKo0V" target="_blank" rel="noopener">Descargar para Windows</a>
-          <a class="button secondary" href="https://drive.proton.me/urls/TKWXFEBT04#yCDzhb8Wy2Iu" target="_blank" rel="noopener">Descargar para Android</a>
-        </div>
+      <div><p class="eyebrow">Versión en desarrollo</p><h2 id="prealfa">Beta v0.5</h2>
+        <p class="release-copy">Descargas de Beta v0.5 próximamente para Windows, Android y Meta Quest 3 y 3S.</p>
       </div>
       <div class="controls">
         <h3>Controles de teclado</h3>
@@ -445,8 +450,43 @@
         </dl>
       </div>
     </section>
+    <section id="xr" class="shell section" aria-labelledby="xr-titulo">
+      <div class="gallery-heading">
+        <h2 id="xr-titulo">Xilotrón XR</h2>
+        <p>Realidad mixta para Meta Quest 3 y Quest 3S</p>
+      </div>
+      <div class="xr-layout">
+        <a class="image-zoom xr-illustration" href="media/xilotron-xr-beta.webp">
+          <img src="media/xilotron-xr-beta.webp" alt="Ilustración de la recreativa de Xilotrón XR en un salón, con guantes virtuales y un interceptor que sale de la pantalla." width="1024" height="1536" loading="lazy">
+        </a>
+        <article class="controls">
+        <ul>
+          <li>Interacción física con la palanca y los botones de la recreativa.</li>
+          <li>Compatibilidad con mandos Touch y Xbox Bluetooth.</li>
+          <li>Posibilidad de colocar, redimensionar y guardar la ubicación de la máquina.</li>
+          <li>Asteroides, naves y fragmentos que salen de la pantalla.</li>
+          <li>Rotura y reparación del cristal.</li>
+          <li>Fuegos artificiales con sonido tridimensional.</li>
+          <li>Panel de configuración para personalizar los efectos XR.</li>
+        </ul>
+        </article>
+      </div>
+    </section>
     <section id="notas-actualizacion" class="shell section" aria-labelledby="notas-titulo">
       <h2 id="notas-titulo">Notas de actualización</h2>
+      <article class="controls">
+        <h3>Beta v0.5</h3>
+        <ul>
+          <li><strong>¡Xilotrón entra en beta!</strong> Con esta versión cerramos la etapa alfa. Ya puedes jugar de principio a fin y descubrir la nueva secuencia final tras derrotar al Coloso de Vharak.</li>
+          <li><strong>Xilotrón llega a la realidad mixta.</strong> Por el momento, la nueva versión XR es exclusiva de Meta Quest 3 y Meta Quest 3S.</li>
+          <li><strong>THORAX entra en combate.</strong> La fase 5 ya tiene su propio miniboss. Tendrás que enfrentarte a THORAX antes de llegar al Coloso de Vharak.</li>
+          <li><strong>El Coloso de Vharak crece un 7 %.</strong> Cada pisada hace temblar la pantalla cuando entra en combate. Su ataque de plasma estrena efectos visuales y, al derrotarlo, oirás latir su cerebro antes de que el Coloso estalle en una cadena de explosiones.</li>
+          <li><strong>Bombas más potentes.</strong> Ahora infligen 40 puntos de daño y eliminan las bolas de plasma que haya disparado el primer superboss. También pueden destruir una formación entera de interceptores esmeralda mientras entra en pantalla.</li>
+          <li><strong>Nueva música para el desenlace.</strong> Un nuevo tema de la banda sonora acompaña el viaje de regreso tras la batalla final.</li>
+          <li><strong>Nuevos créditos.</strong> Una selección de imágenes de las cinco fases acompaña los créditos del juego antes de dar paso a los de la película. Ambos se han traducido a los idiomas del juego.</li>
+          <li><strong>Mejoras y ajustes.</strong> Hemos mejorado los gráficos y ajustado la dificultad. También hemos corregido numerosos errores e incorporado pequeñas mejoras a lo largo del juego.</li>
+        </ul>
+      </article>
       <article class="controls">
         <h3>Alfa v0.4.0</h3>
         <ul>
@@ -547,7 +587,7 @@
     <div class="teaser-player"></div>
     <a class="youtube-link" href="https://www.youtube.com/watch?v=yKz9unEsVpo" target="_blank" rel="noopener">Ver directamente en YouTube</a>
   </dialog>
-  <script src="locales.js?v=alfa-v0.4.0" defer></script>
-  <script src="site.js?v=trailers-alpha" defer></script>
+  <script src="locales.js?v=beta-v0.5" defer></script>
+  <script src="site.js?v=beta-v0.5" defer></script>
 </body>
 </html>

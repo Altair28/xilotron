@@ -174,6 +174,7 @@ Géminis del Vacío|Twins of the Void|Gémeaux du Vide|Gemelli del Vuoto|Zwillin
 Coloso de Vharak|Colossus of Vharak|Colosse de Vharak|Colosso di Vharak|Koloss von Vharak|Vharak qoq tIn|Goloss Vharak
 Victoria contra un superjefe|Superboss victory|Victoire contre un superboss|Vittoria contro un superboss|Sieg gegen einen Superboss|jagh pIn yay|Tûr nan hîr goth
 Resultados|Results|Résultats|Risultati|Ergebnisse|Quj ta'mey|Teith i deliach
+Música del desenlace|Ending music|Musique du dénouement|Musica del finale|Musik zum Finale|bertlham QoQ|Lind i vedui
 Créditos|Credits|Générique|Titoli di coda|Abspann|chavwI' pongmey|Eneth i garthannen
 Fin de partida|Game over|Fin de partie|Partita terminata|Spiel vorbei|rIntaH Quj|Teliad meth
 Récords|High scores|Meilleurs scores|Record|Bestenliste|batlh Qap|Aglarath
