@@ -438,3 +438,6 @@ html[lang="tlh"] .eyebrow { text-transform: none; letter-spacing: .12em; }
 @media (max-width: 700px) {
   .xr-layout { grid-template-columns: 1fr; }
 }
+
+.xr-intro { margin-bottom: 1.5rem; }
+.xr-intro p { margin-top: .75rem; }
