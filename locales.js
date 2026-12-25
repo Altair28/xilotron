@@ -52,7 +52,7 @@ Corregido el bloqueo al pulsar Jugar.|Fixed the freeze when pressing Play.|Bloca
 En Windows y Android, la partida vuelve a arrancar desde el menú.|On Windows and Android, the game now starts from the menu again.|Sous Windows et Android, la partie démarre de nouveau depuis le menu.|Su Windows e Android, la partita si avvia di nuovo dal menu.|Unter Windows und Android startet das Spiel wieder aus dem Menü.|Windows Android jeDaq DuHmeyvo' Quj taghqa'laH.|Vi Windows ac Android, eria i deliach ad o i gilith.
 Arcade espacial|Space arcade game|Arcade spatial|Arcade spaziale|Weltraum-Arcade|logh Quj|Teliach menel
 Cruza el espacio enemigo.|Cross enemy space.|Traversez l’espace ennemi.|Attraversa lo spazio nemico.|Durchquere feindlichen Raum.|jagh logh yIvegh.|Trevo ’wath in gŷd.
-Abre paso a través de su flota.|Fight your way through their fleet.|Frayez-vous un chemin à travers sa flotte.|Fatti strada attraverso la flotta nemica.|Kämpfe dich durch die feindliche Flotte.|jagh yo' yIghoS 'ej yISuv.|Dago trî i chuith in gŷd.
+Ábrete paso a través de su flota.|Fight your way through their fleet.|Frayez-vous un chemin à travers sa flotte.|Fatti strada attraverso la flotta nemica.|Kämpfe dich durch die feindliche Flotte.|jagh yo' yIghoS 'ej yISuv.|Dago trî i chuith in gŷd.
 Ver tráiler del juego|Watch the game trailer|Voir la bande-annonce du jeu|Guarda il trailer del gioco|Spieltrailer ansehen|Quj muchHom yIbej|Tiro i narn dithen i deliach
 Tráiler Alpha v0.1|Alpha v0.1 trailer|Bande-annonce Alpha v0.1|Trailer Alpha v0.1|Trailer zu Alpha v0.1|Alpha v0.1 muchHom|Narn dithen Alpha v0.1
 Tráiler Prealpha v0.21|Prealpha v0.21 trailer|Bande-annonce pré-alpha v0.21|Trailer pre-alpha v0.21|Trailer zu Prealpha v0.21|Prealpha v0.21 muchHom|Narn dithen Prealpha v0.21
