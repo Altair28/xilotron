@@ -206,6 +206,7 @@ El Coloso de Vharak ya tiene su propia banda sonora|The Colossus of Vharak now h
 Versión en desarrollo|In development|Version en développement|Versione in sviluppo|In Entwicklung|Quj luchenmoHtaH|Teliad echad
 Elige tu plataforma para abrir la descarga en Proton Drive.|Choose your platform to open the download in Proton Drive.|Choisissez votre plateforme pour ouvrir le téléchargement dans Proton Drive.|Scegli la tua piattaforma per aprire il download su Proton Drive.|Wähle deine Plattform, um den Download in Proton Drive zu öffnen.|pat yIwIv. Proton DriveDaq Quj yISuq.|Chilio i bad a chabo i deliach vi Proton Drive.
 Descargar para Windows|Download for Windows|Télécharger pour Windows|Scarica per Windows|Für Windows herunterladen|WindowsvaD Quj yISuq|Cabo an Windows
+Descargar para Meta Quest 3 / 3S|Download for Meta Quest 3 / 3S|Télécharger pour Meta Quest 3 / 3S|Scarica per Meta Quest 3 / 3S|Für Meta Quest 3 / 3S herunterladen|Meta Quest 3 / 3SvaD Quj yISuq|Cabo an Meta Quest 3 / 3S
 Descargar para Android|Download for Android|Télécharger pour Android|Scarica per Android|Für Android herunterladen|AndroidvaD Quj yISuq|Cabo an Android
 Controles de teclado|Keyboard controls|Commandes clavier|Comandi da tastiera|Tastatursteuerung|leQmey SeHmeH|Tewith i baid
 Mover la nave|Move the ship|Déplacer le vaisseau|Muovi la nave|Schiff bewegen|Duj yIvIHmoH|Revo i gair
