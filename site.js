@@ -114,6 +114,7 @@ function showImage() {
   const thumbnail = link.querySelector("img");
   const caption = link.closest("figure, .world")?.querySelector("figcaption strong, h3");
   viewerTitle.textContent = caption?.innerText.replace(/\s+/g, " ") || thumbnail.alt;
+  imageViewer.classList.toggle("image-viewer-no-title", Boolean(link.closest("#pelicula, .xr-illustration")));
   viewerImage.alt = thumbnail.alt;
   viewerImage.src = link.href;
   viewerIndex.textContent = (imageIndex + 1) + " / " + galleryItems.length;

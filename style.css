@@ -387,6 +387,8 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-height, 100px
 .image-viewer-header, .image-viewer-footer { display: flex; justify-content: space-between; align-items: center; gap: .65rem; }
 .image-viewer-header { margin-bottom: .65rem; }
 .image-viewer-header h2 { font-size: clamp(1.1rem, 3vw, 1.65rem); letter-spacing: -.02em; line-height: 1.16; }
+.image-viewer-no-title .image-viewer-header { justify-content: flex-end; }
+.image-viewer-no-title #image-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .image-viewer button { padding: .45rem .8rem; min-height: 42px; border: 1px solid var(--line); color: var(--text); background: #201c30; border-radius: .3rem; cursor: pointer; font: inherit; }
 .image-viewer button:hover { background: #342c4a; }
 .image-viewer-stage { display: grid; place-items: center; background: #07060c; }
