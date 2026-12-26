@@ -5,13 +5,14 @@
   const body = section.querySelector("#records-rows");
   let message = "Cargando clasificación…";
   let scores = [];
+  const systems = new Map([["PC", "PC"], ["AND", "Android"], ["XR", "XR"]]);
 
   function render() {
     status.textContent = translateText(message);
     const format = new Intl.NumberFormat(document.documentElement.lang);
     body.replaceChildren(...scores.map((score, index) => {
       const row = document.createElement("tr");
-      for (const value of [index + 1, score.name || "—", format.format(score.score)]) {
+      for (const value of [index + 1, score.name || "—", systems.get(score.device) || "—", format.format(score.score)]) {
         row.insertCell().textContent = value;
       }
       return row;

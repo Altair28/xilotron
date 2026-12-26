@@ -2,6 +2,7 @@
 const localeRows = `
 Descargar Beta v0.6|Download Beta v0.6|Télécharger la bêta v0.6|Scarica la beta v0.6|Beta v0.6 herunterladen|Beta v0.6 yISuq|Cabo Beta v0.6
 Récords mundiales|World leaderboard|Classement mondial|Classifica mondiale|Weltrangliste|qo’ patlh tetlh|Telf amar
+Sistema|System|Système|Sistema|System|pat|Pann
 Puesto|Rank|Rang|Posizione|Platz|patlh|Had
 Piloto|Pilot|Pilote|Pilota|Pilot|DeghwI’|Hir cair
 Puntuación|Score|Score|Punteggio|Punktzahl|mI’|Nothrim
