@@ -441,3 +441,10 @@ html[lang="tlh"] .eyebrow { text-transform: none; letter-spacing: .12em; }
 
 .xr-intro { margin-bottom: 1.5rem; }
 .xr-intro p { margin-top: .75rem; }
+
+.world-records { max-height: 32rem; overflow: auto; border: 1px solid var(--line); border-radius: .65rem; }
+.world-records table { width: 100%; border-collapse: collapse; }
+.world-records th, .world-records td { padding: .65rem clamp(.4rem, 2vw, 1rem); text-align: start; border-bottom: 1px solid var(--line); }
+.world-records thead { position: sticky; top: 0; background: #171525; }
+.world-records td:nth-child(2) { overflow-wrap: anywhere; }
+.world-records th:last-child, .world-records td:last-child { text-align: end; font-variant-numeric: tabular-nums; }

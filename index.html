@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#0a0a12">
   <link rel="icon" href="media/nave.webp" type="image/webp">
   <link rel="preload" href="media/arte-alpha-escuadrones.webp" as="image">
-  <link rel="stylesheet" href="style.css?v=xr-intro">
+  <link rel="stylesheet" href="style.css?v=beta-v0.6">
 </head>
 <body>
   <div id="inicio" tabindex="-1"></div>
@@ -20,12 +20,13 @@
         <a href="#juego">El juego</a>
         <a href="#pelicula">La película</a>
         <a href="#musica">Música</a>
+        <a href="#records-mundiales">Récords mundiales</a>
         <a href="#xr">Xilotrón XR</a>
         <a href="#notas-actualizacion">Notas de actualización</a>
         <a href="#aviso-legal">Aviso legal</a>
       </div>
       <div class="nav-tools">
-        <a class="nav-release" href="#version">Descargar Beta v0.5</a>
+        <a class="nav-release" href="#version">Descargar Beta v0.6</a>
         <label class="site-language" hidden>
           <span>Idioma de la web</span>
           <select id="site-language" aria-label="Idioma de la web">
@@ -432,12 +433,12 @@
       </div>
     </section>
     <section id="version" class="shell section release" aria-labelledby="prealfa">
-      <div><p class="eyebrow">Versión en desarrollo</p><h2 id="prealfa">Beta v0.5</h2>
+      <div><p class="eyebrow">Versión en desarrollo</p><h2 id="prealfa">Beta v0.6</h2>
         <p class="release-copy">Elige tu plataforma para abrir la descarga en Proton Drive.</p>
         <div class="actions release-downloads">
-          <a class="button primary" href="https://drive.proton.me/urls/21VFR58PAR#V3eTLUbUaJql" target="_blank" rel="noopener">Descargar para Windows</a>
-          <a class="button secondary" href="https://drive.proton.me/urls/K5WMH6HV30#sEJwuwwDc3yE" target="_blank" rel="noopener">Descargar para Android</a>
-          <a class="button secondary" href="https://drive.proton.me/urls/1ASP5VT3WG#az0W4a1dNwlP" target="_blank" rel="noopener">Descargar para Meta Quest 3 / 3S</a>
+          <a class="button primary" href="https://drive.proton.me/urls/AY6J4BCWVG#SoLwCajrVDUA" target="_blank" rel="noopener">Descargar para Windows</a>
+          <a class="button secondary" href="https://drive.proton.me/urls/NFPVV4MEGM#im6JQEqUiFgS" target="_blank" rel="noopener">Descargar para Android</a>
+          <a class="button secondary" href="https://drive.proton.me/urls/WKXEM1NZCC#VHIO2wlxrmRL" target="_blank" rel="noopener">Descargar para Meta Quest 3 / 3S</a>
         </div>
       </div>
       <div class="controls">
@@ -479,14 +480,35 @@
               <li>Panel de configuración para personalizar los efectos XR.</li>
             </ul>
             <div class="actions release-downloads">
-              <a class="button primary" href="https://drive.proton.me/urls/1ASP5VT3WG#az0W4a1dNwlP" target="_blank" rel="noopener">Descargar para Meta Quest 3 / 3S</a>
+              <a class="button primary" href="https://drive.proton.me/urls/WKXEM1NZCC#VHIO2wlxrmRL" target="_blank" rel="noopener">Descargar para Meta Quest 3 / 3S</a>
             </div>
           </article>
         </div>
       </div>
     </section>
+    <section id="records-mundiales" class="shell section" aria-labelledby="records-titulo">
+      <div class="gallery-heading">
+        <h2 id="records-titulo">Récords mundiales</h2>
+      </div>
+      <p id="records-status" role="status">Cargando clasificación…</p>
+      <div class="world-records" hidden>
+        <table aria-labelledby="records-titulo">
+          <thead><tr><th scope="col">Puesto</th><th scope="col">Piloto</th><th scope="col">Puntuación</th></tr></thead>
+          <tbody id="records-rows"></tbody>
+        </table>
+      </div>
+    </section>
     <section id="notas-actualizacion" class="shell section" aria-labelledby="notas-titulo">
       <h2 id="notas-titulo">Notas de actualización</h2>
+      <article class="controls">
+        <h3>Beta v0.6</h3>
+        <ul>
+          <li>Estrenamos sistema de logros. Desbloquea 33 logros y descubre nuevos retos en cada fase.</li>
+          <li>Tabla de récords mundiales online. Publica tu mejor puntuación, compite con tus amigos y descubre qué puesto ocupas entre los pilotos de todo el mundo.</li>
+          <li>Más profundidad en XR. En Meta Quest 3 y 3S, las estrellas del menú, los fondos de las cinco fases y los escenarios de los cuatro primeros superbosses estrenan efectos de profundidad 3D en la pantalla de la recreativa.</li>
+          <li>Correcciones y rendimiento. Hemos corregido varios errores, mejorado el rendimiento e incorporado pequeñas mejoras en todo el juego.</li>
+        </ul>
+      </article>
       <article class="controls">
         <h3>Beta v0.5</h3>
         <ul>
@@ -600,7 +622,8 @@
     <div class="teaser-player"></div>
     <a class="youtube-link" href="https://www.youtube.com/watch?v=yKz9unEsVpo" target="_blank" rel="noopener">Ver directamente en YouTube</a>
   </dialog>
-  <script src="locales.js?v=abre-te-paso" defer></script>
+  <script src="locales.js?v=beta-v0.6" defer></script>
   <script src="site.js?v=beta-v0.5" defer></script>
+  <script src="world-scores.js?v=beta-v0.6" defer></script>
 </body>
 </html>
