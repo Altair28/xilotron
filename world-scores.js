@@ -6,15 +6,29 @@
   let message = "Cargando clasificación…";
   let scores = [];
   const systems = new Map([["PC", "PC"], ["AND", "Android"], ["XR", "XR"]]);
+  const medals = ["🥇", "🥈", "🥉"];
 
   function render() {
     status.textContent = translateText(message);
     const format = new Intl.NumberFormat(document.documentElement.lang);
     body.replaceChildren(...scores.map((score, index) => {
       const row = document.createElement("tr");
-      for (const value of [index + 1, score.name || "—", systems.get(score.device) || "—", format.format(score.score)]) {
-        row.insertCell().textContent = value;
+      const position = index + 1;
+      if (position <= 10) row.classList.add("record-top-ten");
+      const rank = row.insertCell();
+      rank.textContent = position;
+      if (medals[index]) {
+        row.dataset.podium = position;
+        const medal = document.createElement("span");
+        medal.setAttribute("aria-hidden", "true");
+        medal.textContent = medals[index];
+        rank.append(" ", medal);
       }
+      row.insertCell().textContent = score.name || "—";
+      const system = row.insertCell();
+      system.textContent = systems.get(score.device) || "—";
+      if (systems.has(score.device)) system.dataset.system = score.device;
+      row.insertCell().textContent = format.format(score.score);
       return row;
     }));
     status.hidden = scores.length > 0;
