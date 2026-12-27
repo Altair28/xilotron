@@ -452,6 +452,7 @@ html[lang="tlh"] .eyebrow { text-transform: none; letter-spacing: .12em; }
 .world-records th:last-child, .world-records td:last-child { text-align: end; font-variant-numeric: tabular-nums; }
 .world-records td:first-child { white-space: nowrap; }
 .world-records .record-top-ten { background: #232039; color: #e0d4ff; }
+.world-records .record-player { background: #171d2d; }
 .world-records [data-podium="1"] { background: #332819; color: #ffd76f; }
 .world-records [data-podium="2"] { background: #252b37; color: #dce5f2; }
 .world-records [data-podium="3"] { background: #35251f; color: #f0ad84; }

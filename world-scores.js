@@ -15,6 +15,7 @@
       const row = document.createElement("tr");
       const position = index + 1;
       if (position <= 10) row.classList.add("record-top-ten");
+      else if (score.seeded !== true && systems.has(score.device)) row.classList.add("record-player");
       const rank = row.insertCell();
       rank.textContent = position;
       if (medals[index]) {
