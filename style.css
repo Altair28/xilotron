@@ -460,3 +460,11 @@ html[lang="tlh"] .eyebrow { text-transform: none; letter-spacing: .12em; }
 .world-records [data-system="XR"] { color: #83caff; }
 .world-records [data-system="AND"] { color: #92e8a5; }
 .world-records [data-system="PC"] { color: #ffe486; }
+
+.world-awards { max-height: 36rem; margin-top: 1rem; }
+.world-awards tbody th { color: #e0d4ff; overflow-wrap: anywhere; }
+.world-awards img { display: block; width: clamp(2rem, 6vw, 3.5rem); height: auto; aspect-ratio: 1; object-fit: contain; }
+.world-awards td:last-child { white-space: nowrap; color: #d6a5ff; }
+@media (max-width: 520px) {
+  .world-awards th, .world-awards td { font-size: .82rem; padding-inline: .35rem; }
+}

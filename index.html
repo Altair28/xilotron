@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#0a0a12">
   <link rel="icon" href="media/nave.webp" type="image/webp">
   <link rel="preload" href="media/arte-alpha-escuadrones.webp" as="image">
-  <link rel="stylesheet" href="style.css?v=records-jugadores">
+  <link rel="stylesheet" href="style.css?v=logros-mundiales">
 </head>
 <body>
   <div id="inicio" tabindex="-1"></div>
@@ -20,6 +20,7 @@
         <a href="#juego">El juego</a>
         <a href="#pelicula">La película</a>
         <a href="#musica">Música</a>
+        <a href="#logros-mundiales">Logros mundiales</a>
         <a href="#records-mundiales">Récords mundiales</a>
         <a href="#xr">Xilotrón XR</a>
         <a href="#notas-actualizacion">Notas de actualización</a>
@@ -499,6 +500,55 @@
         </table>
       </div>
     </section>
+    <section id="logros-mundiales" class="shell section" aria-labelledby="logros-titulo">
+      <div class="gallery-heading"><h2 id="logros-titulo">Logros mundiales</h2></div>
+      <p>Porcentaje entre los pilotos que comparten sus logros.</p>
+      <p id="logros-status" role="status">Cargando porcentajes…</p>
+      <div class="world-records world-awards">
+        <table aria-labelledby="logros-titulo">
+          <thead><tr><th scope="col">Icono</th><th scope="col">Logro</th><th scope="col">Descripción</th><th scope="col">% de pilotos</th></tr></thead>
+          <tbody>
+          <tr><td><img src="media/logros/kills_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">PRIMER CONTACTO</th><td>DESTRUYE TU PRIMER ENEMIGO</td><td data-award="kills_1">—</td></tr>
+          <tr><td><img src="media/logros/kills_100.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">CENTURIÓN</th><td>DESTRUYE 100 ENEMIGOS EN TOTAL</td><td data-award="kills_100">—</td></tr>
+          <tr><td><img src="media/logros/kills_1000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">AZOTE ESTELAR</th><td>DESTRUYE 1000 ENEMIGOS EN TOTAL</td><td data-award="kills_1000">—</td></tr>
+          <tr><td><img src="media/logros/kills_10000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">FIN DE LA FLOTA</th><td>DESTRUYE 10000 ENEMIGOS EN TOTAL</td><td data-award="kills_10000">—</td></tr>
+          <tr><td><img src="media/logros/kills_100000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">LEYENDA GALÁCTICA</th><td>DESTRUYE 100000 ENEMIGOS EN TOTAL</td><td data-award="kills_100000">—</td></tr>
+          <tr><td><img src="media/logros/streak_100.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">CIEN DE UN TIRÓN</th><td>DESTRUYE 100 ENEMIGOS EN UNA PARTIDA</td><td data-award="streak_100">—</td></tr>
+          <tr><td><img src="media/logros/games_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">BAUTISMO DE FUEGO</th><td>TERMINA TU PRIMERA PARTIDA</td><td data-award="games_1">—</td></tr>
+          <tr><td><img src="media/logros/games_10.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">OTRA MONEDA</th><td>TERMINA 10 PARTIDAS</td><td data-award="games_10">—</td></tr>
+          <tr><td><img src="media/logros/games_50.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">HABITUAL DEL SALÓN</th><td>TERMINA 50 PARTIDAS</td><td data-award="games_50">—</td></tr>
+          <tr><td><img src="media/logros/games_100.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">VETERANO DE CABINA</th><td>TERMINA 100 PARTIDAS</td><td data-award="games_100">—</td></tr>
+          <tr><td><img src="media/logros/minutes_60.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">HORA PUNTA</th><td>ACUMULA 60 MINUTOS DE JUEGO</td><td data-award="minutes_60">—</td></tr>
+          <tr><td><img src="media/logros/minutes_600.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">TURNO DE NOCHE</th><td>ACUMULA 600 MINUTOS DE JUEGO</td><td data-award="minutes_600">—</td></tr>
+          <tr><td><img src="media/logros/best_100000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">SEIS CIFRAS</th><td>SUMA 100000 PUNTOS EN UNA PARTIDA</td><td data-award="best_100000">—</td></tr>
+          <tr><td><img src="media/logros/best_200000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">DOBLE O NADA</th><td>SUMA 200000 PUNTOS EN UNA PARTIDA</td><td data-award="best_200000">—</td></tr>
+          <tr><td><img src="media/logros/best_350000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">AS DE ASES</th><td>SUMA 350000 PUNTOS EN UNA PARTIDA</td><td data-award="best_350000">—</td></tr>
+          <tr><td><img src="media/logros/bosses_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">MATAGIGANTES</th><td>DERROTA A TU PRIMER SUPERJEFE</td><td data-award="bosses_1">—</td></tr>
+          <tr><td><img src="media/logros/bosses_10.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">CAZARRECOMPENSAS</th><td>DERROTA A 10 SUPERJEFES EN TOTAL</td><td data-award="bosses_10">—</td></tr>
+          <tr><td><img src="media/logros/bosses_100.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">EL ÚLTIMO TITÁN</th><td>DERROTA A 100 SUPERJEFES EN TOTAL</td><td data-award="bosses_100">—</td></tr>
+          <tr><td><img src="media/logros/powers_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">CHISPA INICIAL</th><td>ACTIVA TU PRIMER SUPERPODER</td><td data-award="powers_1">—</td></tr>
+          <tr><td><img src="media/logros/powers_50.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">SOBRECARGA</th><td>ACTIVA 50 SUPERPODERES EN TOTAL</td><td data-award="powers_50">—</td></tr>
+          <tr><td><img src="media/logros/clean_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">VUELO IMPECABLE</th><td>VENCE AL SUPERJEFE SIN PERDER VIDAS EN TODA LA FASE</td><td data-award="clean_1">—</td></tr>
+          <tr><td><img src="media/logros/no_bomb_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">MECHA INTACTA</th><td>VENCE A UN SUPERJEFE SIN USAR BOMBAS DESDE EL ANTERIOR</td><td data-award="no_bomb_1">—</td></tr>
+          <tr><td><img src="media/logros/last_life_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">AL FILO DEL ABISMO</th><td>VENCE A UN SUPERJEFE CON TU ÚLTIMA VIDA</td><td data-award="last_life_1">—</td></tr>
+          <tr><td><img src="media/logros/wins_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">EL OCASO DE VHARAK</th><td>DERROTA A VHARAK EN EL COMBATE FINAL</td><td data-award="wins_1">—</td></tr>
+          <tr><td><img src="media/logros/sb1_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">CHATARRA ESPACIAL</th><td>DERROTA AL DREADNOUGHT</td><td data-award="sb1_1">—</td></tr>
+          <tr><td><img src="media/logros/sb2_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">PESADILLA RECICLADA</th><td>DERROTA AL ENGENDRO BIOMECÁNICO</td><td data-award="sb2_1">—</td></tr>
+          <tr><td><img src="media/logros/sb3_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">TIEMPO MUERTO</th><td>DERROTA AL TITÁN KRONOS</td><td data-award="sb3_1">—</td></tr>
+          <tr><td><img src="media/logros/sb4_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">DOS POR UNO</th><td>DERROTA A GÉMINIS DEL VACÍO</td><td data-award="sb4_1">—</td></tr>
+          <tr><td><img src="media/logros/coins_1000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">CALDERILLA ESPACIAL</th><td>RECOGE 1000 MONEDAS EN TOTAL</td><td data-award="coins_1000">—</td></tr>
+          <tr><td><img src="media/logros/coins_10000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">HACIENDO CAJA</th><td>RECOGE 10000 MONEDAS EN TOTAL</td><td data-award="coins_10000">—</td></tr>
+          <tr><td><img src="media/logros/coins_100000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">PASTA GANSA</th><td>RECOGE 100000 MONEDAS EN TOTAL</td><td data-award="coins_100000">—</td></tr>
+          <tr><td><img src="media/logros/field_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">NI UN RASGUÑO</th><td>FASE 2: CRUZA EL CAMPO DE ASTEROIDES SIN MORIR</td><td data-award="field_1">—</td></tr>
+          <tr><td><img src="media/logros/fistro_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">FISTRO!</th><td>JUEGA TU PRIMERA PARTIDA EN MODO CHIQUITO</td><td data-award="fistro_1">—</td></tr>
+          <tr><td><img src="media/logros/testpilot_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">PILOTO DE PRUEBAS</th><td>PIERDE TODAS LAS NAVES SIN DESTRUIR ENEMIGOS</td><td data-award="testpilot_1">—</td></tr>
+          <tr><td><img src="media/logros/pacifist_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">PACIFISTA</th><td>LLEGA AL SUPERBOSS SIN BAJAS POR TIROS NI BOMBAS</td><td data-award="pacifist_1">—</td></tr>
+          <tr><td><img src="media/logros/stock_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">CON LO PUESTO</th><td>VENCE AL SUPERBOSS SIN RECOGER MEJORAS EN LA FASE</td><td data-award="stock_1">—</td></tr>
+          <tr><td><img src="media/logros/arsenal_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">ARMADO HASTA LOS DIENTES</th><td>DOBLE O TRIPLE, VELOCIDAD Y MISILES MAX + VERTICAL Y 2 ADDONS</td><td data-award="arsenal_1">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
     <section id="notas-actualizacion" class="shell section" aria-labelledby="notas-titulo">
       <h2 id="notas-titulo">Notas de actualización</h2>
       <article class="controls">
@@ -633,8 +683,9 @@
     <div class="teaser-player"></div>
     <a class="youtube-link" href="https://www.youtube.com/watch?v=yKz9unEsVpo" target="_blank" rel="noopener">Ver directamente en YouTube</a>
   </dialog>
-  <script src="locales.js?v=beta-v0.7" defer></script>
+  <script src="locales.js?v=logros-mundiales" defer></script>
   <script src="site.js?v=visor-rotulos" defer></script>
   <script src="world-scores.js?v=records-jugadores" defer></script>
+  <script src="world-awards.js?v=1" defer></script>
 </body>
 </html>

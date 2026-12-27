@@ -1,5 +1,88 @@
 // Spanish source | English | French | Italian | German | Klingon | Neo-Sindarin.
 const localeRows = `
+Logros mundiales|Global achievements|Succès mondiaux|Obiettivi mondiali|Weltweite Erfolge|qo’ chavmey|Chavath amar
+Porcentaje entre los pilotos que comparten sus logros.|Percentage of pilots who share their achievements.|Pourcentage parmi les pilotes qui partagent leurs succès.|Percentuale tra i piloti che condividono i propri obiettivi.|Anteil der Piloten, die ihre Erfolge teilen.|chavmey cha’bogh DeghwI’pu’ vatlhvI’|Rann o chair i dannar i chavath
+Cargando porcentajes…|Loading percentages…|Chargement des pourcentages…|Caricamento delle percentuali…|Prozentwerte werden geladen…|vatlhvI’mey lI’…|Renn tolthar…
+Icono|Icon|Icône|Icona|Symbol|Degh|Têw
+Logro|Achievement|Succès|Obiettivo|Erfolg|chav|Chav
+Descripción|Description|Description|Descrizione|Beschreibung|QIjmeH mu’mey|Pethath
+% de pilotos|% of pilots|% des pilotes|% di piloti|% der Piloten|DeghwI’pu’ %|% o chair
+Los porcentajes se muestran a partir de cinco pilotos participantes.|Percentages are shown once at least five pilots participate.|Les pourcentages s’affichent à partir de cinq pilotes participants.|Le percentuali sono visibili con almeno cinque piloti partecipanti.|Prozentwerte erscheinen ab fünf teilnehmenden Piloten.|vagh DeghwI’pu’ jeSchoHDI’ vatlhvI’mey cha’lu’.|Renn tennir ir vagh chair maethar.
+No se han podido cargar los porcentajes.|Percentages could not be loaded.|Impossible de charger les pourcentages.|Impossibile caricare le percentuali.|Prozentwerte konnten nicht geladen werden.|vatlhvI’mey lI’laHbe’lu’.|Ú-belin tolthad i renn.
+PRIMER CONTACTO|FIRST CONTACT|PREMIER CONTACT|PRIMO CONTATTO|ERSTKONTAKT|wa’DIch ghom|Govannas vin
+DESTRUYE TU PRIMER ENEMIGO|DESTROY YOUR FIRST ENEMY|DÉTRUIS TON PREMIER ENNEMI|DISTRUGGI IL PRIMO NEMICO|BESIEGE DEN ERSTEN GEGNER|jaghlIj wa’DIch yIQaw’|Dago i goth vin
+CENTURIÓN|CENTURION|CENTURION|CENTURIONE|ZENTURIO|vatlh SuvwI’|Dagar haran
+DESTRUYE 100 ENEMIGOS EN TOTAL|DESTROY 100 ENEMIES IN TOTAL|DÉTRUIS 100 ENNEMIS AU TOTAL|DISTRUGGI 100 NEMICI IN TOTALE|BESIEGE INSGESAMT 100 GEGNER|Hoch 100 jagh tIQaw’|Dago 100 goth illim
+AZOTE ESTELAR|STAR SCOURGE|FLÉAU STELLAIRE|FLAGELLO STELLARE|STERNENSCHRECK|Hov Qaw’wI’|Dagor ngil
+DESTRUYE 1000 ENEMIGOS EN TOTAL|DESTROY 1000 ENEMIES IN TOTAL|DÉTRUIS 1000 ENNEMIS AU TOTAL|DISTRUGGI 1000 NEMICI IN TOTALE|BESIEGE INSGESAMT 1000 GEGNER|Hoch 1000 jagh tIQaw’|Dago 1000 goth illim
+FIN DE LA FLOTA|FLEET BREAKER|FIN DE LA FLOTTE|FINE DELLA FLOTTA|FLOTTENBRECHER|yo’ ghorwI’|Dagror i chuith
+DESTRUYE 10000 ENEMIGOS EN TOTAL|DESTROY 10000 ENEMIES IN TOTAL|DÉTRUIS 10000 ENNEMIS AU TOTAL|DISTRUGGI 10000 NEMICI IN TOTALE|BESIEGE INSGESAMT 10000 GEGNER|Hoch 10000 jagh tIQaw’|Dago 10000 goth illim
+LEYENDA GALÁCTICA|GALACTIC LEGEND|LÉGENDE GALACTIQUE|LEGGENDA GALATTICA|GALAKTISCHE LEGENDE|qIb lut|Narn e-menel
+DESTRUYE 100000 ENEMIGOS EN TOTAL|DESTROY 100000 ENEMIES IN TOTAL|DÉTRUIS 100000 ENNEMIS AU TOTAL|DISTRUGGI 100000 NEMICI IN TOTALE|BESIEGE INSGESAMT 100000 GEGNER|Hoch 100000 jagh tIQaw’|Dago 100000 goth illim
+CIEN DE UN TIRÓN|HUNDRED IN ONE|CENT EN UNE FOIS|CENTO IN UN COLPO|HUNDERT AUF EINMAL|wa’vatlh rIn|Harad erui
+DESTRUYE 100 ENEMIGOS EN UNA PARTIDA|DESTROY 100 ENEMIES IN ONE GAME|DÉTRUIS 100 ENNEMIS EN UNE PARTIE|DISTRUGGI 100 NEMICI IN UNA PARTITA|BESIEGE 100 GEGNER IN EINEM SPIEL|wa’ QujDaq 100 jagh tIQaw’|Dago 100 goth vi er vaeth
+BAUTISMO DE FUEGO|TRIAL BY FIRE|BAPTÊME DU FEU|BATTESIMO DEL FUOCO|FEUERTAUFE|qul wejpuH|Echuio na naur
+TERMINA TU PRIMERA PARTIDA|FINISH YOUR FIRST GAME|TERMINE TA PREMIÈRE PARTIE|FINISCI LA PRIMA PARTITA|BEENDE DEIN ERSTES SPIEL|wa’DIch QujlIj yIrInmoH|Togo na vedui i vaeth vin
+OTRA MONEDA|ONE MORE COIN|ENCORE UNE PIÈCE|UN ALTRO GETTONE|NOCH EINE MÜNZE|latlh Huch|Mirian ad
+TERMINA 10 PARTIDAS|FINISH 10 GAMES|TERMINE 10 PARTIES|FINISCI 10 PARTITE|BEENDE 10 SPIELE|10 Quj tIrInmoH|Togo na vedui 10 vaeth
+HABITUAL DEL SALÓN|ARCADE REGULAR|HABITUÉ DU COIN|DI CASA IN SALA|STAMMGAST|Quj pa’ juppu’|Mellon i tham
+TERMINA 50 PARTIDAS|FINISH 50 GAMES|TERMINE 50 PARTIES|FINISCI 50 PARTITE|BEENDE 50 SPIELE|50 Quj tIrInmoH|Togo na vedui 50 vaeth
+VETERANO DE CABINA|COCKPIT VETERAN|VÉTÉRAN DU COCKPIT|VETERANO DI VOLO|COCKPITVETERAN|Quj jan SuvwI’ qan|Maethor iaur i dur
+TERMINA 100 PARTIDAS|FINISH 100 GAMES|TERMINE 100 PARTIES|FINISCI 100 PARTITE|BEENDE 100 SPIELE|100 Quj tIrInmoH|Togo na vedui 100 vaeth
+HORA PUNTA|RUSH HOUR|HEURE DE POINTE|ORA DI PUNTA|STOSSZEIT|poH potlh|Lû thind
+ACUMULA 60 MINUTOS DE JUEGO|PLAY FOR 60 MINUTES IN TOTAL|JOUE 60 MINUTES EN TOUT|GIOCA PER 60 MINUTI IN TOTALE|SPIELE INSGESAMT 60 MINUTEN|Hoch 60 tup yIQuj|Vaetho an 60 lû dithen illim
+TURNO DE NOCHE|NIGHT SHIFT|SERVICE DE NUIT|TURNO DI NOTTE|NACHTSCHICHT|ram Qu’|Tâd e-dû
+ACUMULA 600 MINUTOS DE JUEGO|PLAY FOR 600 MINUTES IN TOTAL|JOUE 600 MINUTES EN TOUT|GIOCA PER 600 MINUTI IN TOTALE|SPIELE INSGESAMT 600 MINUTEN|Hoch 600 tup yIQuj|Vaetho an 600 lû dithen illim
+SEIS CIFRAS|SIX FIGURES|SIX CHIFFRES|SEI CIFRE|SECHSSTELLIG|jav mI’|Eneg nothrim
+SUMA 100000 PUNTOS EN UNA PARTIDA|SCORE 100000 POINTS IN ONE GAME|MARQUE 100000 POINTS EN UNE PARTIE|FAI 100000 PUNTI IN UNA PARTITA|HOLE 100000 PUNKTE IN EINEM SPIEL|wa’ QujDaq 100000 mI’ yISuq|Hebo 100000 nothrim vi er vaeth
+DOBLE O NADA|DOUBLE OR NOTHING|QUITTE OU DOUBLE|RADDOPPIA O LASCIA|DOPPELT ODER NICHTS|cha’logh pagh|Tâd egor ú
+SUMA 200000 PUNTOS EN UNA PARTIDA|SCORE 200000 POINTS IN ONE GAME|MARQUE 200000 POINTS EN UNE PARTIE|FAI 200000 PUNTI IN UNA PARTITA|HOLE 200000 PUNKTE IN EINEM SPIEL|wa’ QujDaq 200000 mI’ yISuq|Hebo 200000 nothrim vi er vaeth
+AS DE ASES|ACE OF ACES|AS DES AS|ASSO DEGLI ASSI|ASS DER ASSE|DeghwI’ nIvqu’|Hir cair vellach
+SUMA 350000 PUNTOS EN UNA PARTIDA|SCORE 350000 POINTS IN ONE GAME|MARQUE 350000 POINTS EN UNE PARTIE|FAI 350000 PUNTI IN UNA PARTITA|HOLE 350000 PUNKTE IN EINEM SPIEL|wa’ QujDaq 350000 mI’ yISuq|Hebo 350000 nothrim vi er vaeth
+MATAGIGANTES|GIANT SLAYER|TUEUR DE GÉANTS|AMMAZZAGIGANTI|RIESENTÖTER|tInwI’ HoHwI’|Dagnir in ered
+DERROTA A TU PRIMER SUPERJEFE|DEFEAT YOUR FIRST SUPERBOSS|BATS TON PREMIER SUPER BOSS|BATTI IL PRIMO SUPERBOSS|BESIEGE DEN ERSTEN SUPERBOSS|superboss wa’DIch yIjey|Dago i hîr dûr vin
+CAZARRECOMPENSAS|BOUNTY HUNTER|CHASSEUR DE PRIMES|CACCIATORE DI TAGLIE|KOPFGELDJÄGER|tev nejwI’|Faron e-vaud
+DERROTA A 10 SUPERJEFES EN TOTAL|DEFEAT 10 SUPERBOSSES IN TOTAL|BATS 10 SUPER BOSS AU TOTAL|BATTI 10 SUPERBOSS IN TOTALE|BESIEGE INSGESAMT 10 SUPERBOSSE|Hoch 10 superboss tIjey|Dago 10 hîr dûr illim
+EL ÚLTIMO TITÁN|THE LAST TITAN|LE DERNIER TITAN|L’ULTIMO TITANO|DER LETZTE TITAN|tay’tan Qav|Torod vedui
+DERROTA A 100 SUPERJEFES EN TOTAL|DEFEAT 100 SUPERBOSSES IN TOTAL|BATS 100 SUPER BOSS AU TOTAL|BATTI 100 SUPERBOSS IN TOTALE|BESIEGE INSGESAMT 100 SUPERBOSSE|Hoch 100 superboss tIjey|Dago 100 hîr dûr illim
+CHISPA INICIAL|FIRST SPARK|PREMIÈRE ÉTINCELLE|PRIMA SCINTILLA|ZÜNDFUNKE|wa’DIch qulHom|Thinnas vin
+ACTIVA TU PRIMER SUPERPODER|USE YOUR FIRST SUPERPOWER|ACTIVE TON PREMIER SUPER POUVOIR|USA IL PRIMO SUPERPOTERE|NUTZE DIE ERSTE SUPERKRAFT|HoS le’lIj wa’DIch yIchu’|Togo i dûr erui vin
+SOBRECARGA|OVERLOAD|SURCHARGE|SOVRACCARICO|ÜBERLADUNG|HoS law’qu’|Dûr orchal
+ACTIVA 50 SUPERPODERES EN TOTAL|USE 50 SUPERPOWERS IN TOTAL|ACTIVE 50 SUPER POUVOIRS AU TOTAL|USA 50 SUPERPOTERI IN TOTALE|NUTZE 50 SUPERKRÄFTE INSGESAMT|Hoch 50 HoS le’ tIchu’|Togo 50 dûr erui illim
+VUELO IMPECABLE|FLAWLESS FLIGHT|VOL PARFAIT|VOLO PERFETTO|PERFEKTER FLUG|nItbogh puv|Revias glân
+VENCE AL SUPERJEFE SIN PERDER VIDAS EN TODA LA FASE|BEAT THE SUPERBOSS WITHOUT DYING IN THE ENTIRE STAGE|BATS LE SUPERBOSS SANS MOURIR DE TOUT LE NIVEAU|BATTI IL SUPERBOSS SENZA MORIRE IN TUTTA LA FASE|BESIEGE DEN SUPERBOSS OHNE TOD IM GESAMTEN LEVEL|mIch naQDaq bIHeghbe’taHvIS superboss yIjey|Dago i hîr dûr ú dhannad trî i barad
+MECHA INTACTA|FUSE INTACT|MÈCHE INTACTE|MICCIA INTATTA|LUNTE INTAKT|jorwI’ chu’be’lu’|Naur dín
+VENCE A UN SUPERJEFE SIN USAR BOMBAS DESDE EL ANTERIOR|BEAT A SUPERBOSS WITHOUT BOMBS SINCE THE LAST|BATS UN SUPER BOSS SANS BOMBE DEPUIS LE DERNIER|BATTI UN SUPERBOSS SENZA BOMBE DAL PRECEDENTE|SEIT DEM LETZTEN SUPERBOSS KEINE BOMBE NUTZEN|superboss vorgh DaSuvpu’DI’ jorwI’ Dalo’be’taHvIS superboss yIjey|Dago i hîr dûr ú naur o i hîr dûr iaur
+AL FILO DEL ABISMO|ON THE BRINK|AU BORD DU GOUFFRE|SUL FILO|AM ABGRUND|DIS veH|Rîf i dath
+VENCE A UN SUPERJEFE CON TU ÚLTIMA VIDA|BEAT A SUPERBOSS ON YOUR LAST LIFE|BATS UN SUPER BOSS AVEC TA DERNIÈRE VIE|BATTI UN SUPERBOSS CON UNA SOLA VITA|BESIEGE EINEN SUPERBOSS MIT DEM LETZTEN LEBEN|yIn Qav DaghajtaHvIS superboss yIjey|Dago i hîr dûr na i guin vedui
+EL OCASO DE VHARAK|VHARAK FALLS|LA CHUTE DE VHARAK|LA FINE DI VHARAK|VHARAKS ENDE|Vharak bertlham|Meth e-Vharak
+DERROTA A VHARAK EN EL COMBATE FINAL|DEFEAT VHARAK IN THE FINAL BATTLE|BATS VHARAK AU COMBAT FINAL|BATTI VHARAK NELLO SCONTRO FINALE|BESIEGE VHARAK IM FINALE|may’ QavDaq Vharak yIjey|Dago Vharak vi i vaeth vedui
+CHATARRA ESPACIAL|SPACE JUNK|DÉBRIS SPATIAUX|ROTTAMI SPAZIALI|WELTRAUMSCHROTT|logh baSHommey|Ang rainc menel
+DERROTA AL DREADNOUGHT|DEFEAT DREADNOUGHT|VAINCRE DREADNOUGHT|SCONFIGGI DREADNOUGHT|BESIEGE DREADNOUGHT|Dreadnought yIjey|Togo danna Dreadnought
+PESADILLA RECICLADA|RECYCLED NIGHTMARE|CAUCHEMAR RECYCLÉ|INCUBO RICICLATO|RECYCELTER ALBTRAUM|naj qab chu’|Ôl faeg ad
+DERROTA AL ENGENDRO BIOMECÁNICO|DEFEAT BIOMECHANICAL SPAWN|VAINCRE ENGEANCE BIOMÉCANIQUE|SCONFIGGI PROGENIE BIOMECCANICA|BESIEGE BIOMECHANISCHE BRUT|Engendro Biomecánico yIjey|Togo danna i Ulund Gyrnangren
+TIEMPO MUERTO|TIME OUT|TEMPS MORT|TEMPO SCADUTO|AUSZEIT|poH mev|Lû dín
+DERROTA AL TITÁN KRONOS|DEFEAT TITAN KRONOS|VAINCRE TITAN KRONOS|SCONFIGGI TITANO KRONOS|BESIEGE TITAN KRONOS|Titán Kronos yIjey|Togo danna Torod Kronos
+DOS POR UNO|TWO FOR ONE|DEUX POUR UN|DUE PER UNO|ZWEI FÜR EINS|wa’vaD cha’|Tâd an er
+DERROTA A GÉMINIS DEL VACÍO|DEFEAT VOID GEMINI|VAINCRE GÉMEAUX DU VIDE|SCONFIGGI GEMELLI DEL VUOTO|BESIEGE LEERE-ZWILLINGE|Géminis del Vacío tIjey|Togo danna Gwanûr e-Gaw
+CALDERILLA ESPACIAL|SPACE CHANGE|MONNAIE SPATIALE|SPICCIOLI SPAZIALI|WELTRAUMKLEINGELD|logh HuchHom|Mirian menel
+RECOGE 1000 MONEDAS EN TOTAL|COLLECT 1000 COINS IN TOTAL|RAMASSE 1000 PIÈCES EN TOUT|RACCOGLI 1000 MONETE IN TOTALE|SAMMLE INSGESAMT 1000 MÜNZEN|Hoch 1000 HuchHom tIboS|Hebo 1000 mirian illim
+HACIENDO CAJA|CASHING IN|ON ENCAISSE|FACENDO CASSA|KASSE MACHEN|Huch toghwI’|Gonodir mirian
+RECOGE 10000 MONEDAS EN TOTAL|COLLECT 10000 COINS IN TOTAL|RAMASSE 10000 PIÈCES EN TOUT|RACCOGLI 10000 MONETE IN TOTALE|SAMMLE INSGESAMT 10000 MÜNZEN|Hoch 10000 HuchHom tIboS|Hebo 10000 mirian illim
+PASTA GANSA|BIG BUCKS|PLEIN AUX AS|SOLDI A PALATE|KOHLE OHNE ENDE|Huch law’qu’|Mirian enniath
+RECOGE 100000 MONEDAS EN TOTAL|COLLECT 100000 COINS IN TOTAL|RAMASSE 100000 PIÈCES EN TOUT|RACCOGLI 100000 MONETE IN TOTALE|SAMMLE INSGESAMT 100000 MÜNZEN|Hoch 100000 HuchHom tIboS|Hebo 100000 mirian illim
+NI UN RASGUÑO|NOT A SCRATCH|PAS UNE ÉGRATIGNURE|NEANCHE UN GRAFFIO|KEIN KRATZER|rIQ pagh|Ú-harn
+FASE 2: CRUZA EL CAMPO DE ASTEROIDES SIN MORIR|STAGE 2: CROSS THE ASTEROID FIELD WITHOUT DYING|PHASE 2 : TRAVERSE LES ASTÉROÏDES SANS MOURIR|FASE 2: SUPERA GLI ASTEROIDI SENZA MORIRE|PHASE 2: ÜBERLEBE DAS ASTEROIDENFELD OHNE TOD|cha’ mIch: bIHeghbe’taHvIS ghopDap mIch yIjuS|Barad dâd: bado trî i barth sern ú dhannad
+FISTRO!|FISTRO!|FISTRO!|FISTRO!|FISTRO!|Fistro!|Fistro!
+JUEGA TU PRIMERA PARTIDA EN MODO CHIQUITO|PLAY YOUR FIRST GAME IN CHIQUITO MODE|JOUE TA PREMIÈRE PARTIE EN MODE CHIQUITO|GIOCA LA PRIMA PARTITA IN MODALITÀ CHIQUITO|SPIELE ERSTMALS IM CHIQUITO-MODUS|Chiquito patDaq wa’DIch QujlIj yIQuj|Vaetho i vaeth vin mi Chiquito
+PILOTO DE PRUEBAS|TEST PILOT|PILOTE D’ESSAI|PILOTA COLLAUDATORE|TESTPILOT|DeghwI’ waH|Hir cair teith
+PIERDE TODAS LAS NAVES SIN DESTRUIR ENEMIGOS|LOSE ALL SHIPS WITHOUT DESTROYING ENEMIES|PERDS TES VAISSEAUX SANS ABATTRE D’ENNEMIS|PERDI TUTTE LE NAVI SENZA ELIMINARE NEMICI|VERLIERE ALLE SCHIFFE OHNE ABSCHUSS|jagh DaQaw’be’taHvIS Hoch Dujmey tIluj|Awartho il gair ú dhaged goth
+PACIFISTA|PACIFIST|PACIFISTE|PACIFISTA|PAZIFIST|roj parmaq|Mellon e-hîdh
+LLEGA AL SUPERBOSS SIN BAJAS POR TIROS NI BOMBAS|REACH THE SUPERBOSS WITH NO GUN OR BOMB KILLS|ATTEINS LE SUPERBOSS SANS TUER PAR TIR OU BOMBE|VAI AL SUPERBOSS SENZA UCCISIONI CON ARMI O BOMBE|ZUM SUPERBOSS OHNE KILLS DURCH SCHÜSSE ODER BOMBEN|jagh DaHoHbe’taHvIS superboss yISIch, tIH jorwI’ ghap yIlo’Qo’|Tolo na i hîr dûr ú dhaged na daith egor naur
+CON LO PUESTO|AS IS|SANS BONUS|SENZA AIUTI|OHNE EXTRAS|Dochmey motlh neH|Er i baithel
+VENCE AL SUPERBOSS SIN RECOGER MEJORAS EN LA FASE|BEAT THE SUPERBOSS WITHOUT PICKUPS THIS STAGE|BATS LE SUPERBOSS SANS BONUS DANS LE NIVEAU|BATTI IL SUPERBOSS SENZA BONUS NEL LIVELLO|BESIEGE DEN SUPERBOSS OHNE EXTRAS IM LEVEL|mIchDaq DubwI’ DaboSbe’taHvIS superboss yIjey|Dago i hîr dûr ú hebed dûr vin vi i barad
+ARMADO HASTA LOS DIENTES|ARMED TO THE TEETH|ARMÉ JUSQU’AUX DENTS|ARMATO FINO AI DENTI|BIS AN DIE ZÄHNE BEWAFFNET|Hoch nuHmey|I vegil bain
+DOBLE O TRIPLE, VELOCIDAD Y MISILES MAX + VERTICAL Y 2 ADDONS|MAX DOUBLE OR TRIPLE, SPEED, MISSILES + VERTICAL & 2 ADDONS|DOUBLE/TRIPLE, VITESSE ET MISSILES MAX + VERTICAL, 2 PODS|DOPPIO O TRIPLO, VELOCITÀ E MISSILI MAX + VERTICALE E 2 ADDON|2/3-FACH, TEMPO UND RAKETEN MAX + VERTIKAL, 2 PODS|cha’ pagh wej bach, Do pengmey je nIv, vertIcal cha’ addon je|Tâd egor neled haid, lagor a pilinnath vellain, orthad a dâd bain
 Descargar Beta v0.7|Download Beta v0.7|Télécharger la bêta v0.7|Scarica la beta v0.7|Beta v0.7 herunterladen|Beta v0.7 yISuq|Cabo Beta v0.7
 Récords mundiales. Cada jugador puede tener una sola marca en la clasificación mundial por cada dispositivo en el que juegue. Si superas tu mejor puntuación en ese dispositivo, la nueva marca sustituye a la anterior. Ya puedes entrar en la clasificación mundial aunque no superes el récord local más bajo.|World records. Each player can have one world leaderboard entry per device. A better score on that device replaces the previous one. You can now join the world leaderboard even if you do not beat the lowest local record.|Records mondiaux. Chaque joueur peut avoir un score au classement mondial par appareil. Un meilleur score sur cet appareil remplace le précédent. Tu peux figurer au classement mondial même sans battre le plus petit record local.|Record mondiali. Ogni giocatore può avere un punteggio nella classifica mondiale per dispositivo. Un punteggio migliore sullo stesso dispositivo sostituisce il precedente. Puoi entrare in classifica anche senza superare il record locale più basso.|Weltrekorde. Pro Gerät kann jeder Spieler einen Eintrag in der Weltrangliste haben. Eine bessere Punktzahl auf demselben Gerät ersetzt den bisherigen Eintrag. Du kannst dich auch platzieren, wenn du den niedrigsten lokalen Rekord nicht übertriffst.|qo’ patlh tetlh. Hoch janDaq wa’ mI’ ghaj QujwI’. janvetlhDaq mI’lIj DanIvmoHchugh, mI’ ngo’ cho’ mI’ chu’. Daqvam mI’ ’eS Dajeybe’chugh je qo’ tetlhDaq bI’el.|Telf amar. Il vaethor gâr er noth mi dhelf amar am il dur. Noth vellach bo i dur hen tresta i noth iaur. Pelig minnad i dhelf amar ae ú-dog i noth dínol.
 Tu puesto en el mundo. Al entrar en el top 100 o mejorar tu marca dentro de la clasificación, verás tu puesto y tu puntuación. Los cinco primeros puestos tienen un aviso especial.|Your world rank. When you enter the top 100 or improve your ranked score, you will see your rank and score. The top five get a special notification.|Ton rang mondial. Si tu entres dans le top 100 ou améliores ton score au classement, ton rang et ton score s’affichent. Les cinq premières places ont une notification spéciale.|La tua posizione mondiale. Quando entri nella top 100 o migliori il tuo record in classifica, vedrai posizione e punteggio. I primi cinque posti ricevono un avviso speciale.|Dein Weltrang. Wenn du die Top 100 erreichst oder deinen Ranglistenrekord verbesserst, siehst du Rang und Punktzahl. Für die ersten fünf Plätze gibt es eine besondere Meldung.|qo’ patlhlIj. wa’vatlh nIv DacheghDI’ pagh mI’lIj DanIvmoHDI’, patlhlIj mI’lIj je Dalegh. wa’DIch vaghvaD QIn le’ tu’lu’.|Had lín mi amar. Ir menig mi i 100 vellain egor amannog i noth lín, cenig i had a i noth lín. I leben had min garar têw erui.
