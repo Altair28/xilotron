@@ -468,3 +468,5 @@ html[lang="tlh"] .eyebrow { text-transform: none; letter-spacing: .12em; }
 @media (max-width: 520px) {
   .world-awards th, .world-awards td { font-size: .82rem; padding-inline: .35rem; }
 }
+
+.xr-trailer { margin-top: clamp(2rem, 5vw, 4rem); padding-bottom: 0; }

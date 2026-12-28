@@ -181,7 +181,9 @@ Tráiler Alpha v0.1|Alpha v0.1 trailer|Bande-annonce Alpha v0.1|Trailer Alpha v0
 Tráiler Prealpha v0.21|Prealpha v0.21 trailer|Bande-annonce pré-alpha v0.21|Trailer pre-alpha v0.21|Trailer zu Prealpha v0.21|Prealpha v0.21 muchHom|Narn dithen Prealpha v0.21
 Versión en inglés|English version|Version anglaise|Versione inglese|Englische Fassung|England Hol much|Narn na Lam Angol
 Abrir el tráiler en MP4|Open the MP4 trailer|Ouvrir la bande-annonce en MP4|Apri il trailer in MP4|Trailer als MP4 öffnen|MP4 muchHom yIpoSmoH|Tiro i narn dithen vi MP4
-Ver el teaser|Watch the teaser|Voir le teaser|Guarda il teaser|Teaser ansehen|muchHom yIbej|Tiro i narn dithen
+Ver tráiler de Xilotrón XR|Watch the Xilotrón XR trailer|Voir la bande-annonce de Xilotrón XR|Guarda il trailer di Xilotrón XR|Xilotrón-XR-Trailer ansehen|Xilotrón XR muchHom yIbej|Tiro i narn dithen Xilotrón XR
+Ver teaser de la película|Watch the film teaser|Voir le teaser du film|Guarda il teaser del film|Filmteaser ansehen|much muchHom yIbej|Tiro i narn dithen i narn vellyn
+Tráiler de Xilotrón XR|Xilotrón XR trailer|Bande-annonce de Xilotrón XR|Trailer di Xilotrón XR|Xilotrón-XR-Trailer|Xilotrón XR muchHom|Narn dithen Xilotrón XR
 Ilustración promocional|Promotional artwork|Illustration promotionnelle|Illustrazione promozionale|Werbeillustration|Quj muchmeH nagh beQ|Emel i deliach
 Abre fuego.|Open fire.|Ouvrez le feu.|Apri il fuoco.|Feuer frei.|yIbaH.|Hado.
 Mantén el rumbo.|Hold your course.|Gardez le cap.|Mantieni la rotta.|Halte Kurs.|He yIpab.|Pado dan.
