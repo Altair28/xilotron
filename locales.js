@@ -177,8 +177,7 @@ Arcade espacial|Space arcade game|Arcade spatial|Arcade spaziale|Weltraum-Arcade
 Cruza el espacio enemigo.|Cross enemy space.|Traversez l’espace ennemi.|Attraversa lo spazio nemico.|Durchquere feindlichen Raum.|jagh logh yIvegh.|Trevo ’wath in gŷd.
 Ábrete paso a través de su flota.|Fight your way through their fleet.|Frayez-vous un chemin à travers sa flotte.|Fatti strada attraverso la flotta nemica.|Kämpfe dich durch die feindliche Flotte.|jagh yo' yIghoS 'ej yISuv.|Dago trî i chuith in gŷd.
 Ver tráiler del juego|Watch the game trailer|Voir la bande-annonce du jeu|Guarda il trailer del gioco|Spieltrailer ansehen|Quj muchHom yIbej|Tiro i narn dithen i deliach
-Tráiler Alpha v0.1|Alpha v0.1 trailer|Bande-annonce Alpha v0.1|Trailer Alpha v0.1|Trailer zu Alpha v0.1|Alpha v0.1 muchHom|Narn dithen Alpha v0.1
-Tráiler Prealpha v0.21|Prealpha v0.21 trailer|Bande-annonce pré-alpha v0.21|Trailer pre-alpha v0.21|Trailer zu Prealpha v0.21|Prealpha v0.21 muchHom|Narn dithen Prealpha v0.21
+Tráiler Beta v0.8|Beta v0.8 trailer|Bande-annonce bêta v0.8|Trailer beta v0.8|Trailer zu Beta v0.8|Beta v0.8 muchHom|Narn dithen Beta v0.8
 Versión en inglés|English version|Version anglaise|Versione inglese|Englische Fassung|England Hol much|Narn na Lam Angol
 Abrir el tráiler en MP4|Open the MP4 trailer|Ouvrir la bande-annonce en MP4|Apri il trailer in MP4|Trailer als MP4 öffnen|MP4 muchHom yIpoSmoH|Tiro i narn dithen vi MP4
 Ver tráiler de Xilotrón XR|Watch the Xilotrón XR trailer|Voir la bande-annonce de Xilotrón XR|Guarda il trailer di Xilotrón XR|Xilotrón-XR-Trailer ansehen|Xilotrón XR muchHom yIbej|Tiro i narn dithen Xilotrón XR
