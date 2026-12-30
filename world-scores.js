@@ -11,6 +11,9 @@
   function render() {
     status.textContent = translateText(message);
     const format = new Intl.NumberFormat(document.documentElement.lang);
+    const percent = new Intl.NumberFormat(document.documentElement.lang, {
+      style: "percent", minimumFractionDigits: 1, maximumFractionDigits: 1,
+    });
     body.replaceChildren(...scores.map((score, index) => {
       const row = document.createElement("tr");
       const position = index + 1;
@@ -30,6 +33,24 @@
       system.textContent = systems.get(score.device) || "—";
       if (systems.has(score.device)) system.dataset.system = score.device;
       row.insertCell().textContent = format.format(score.score);
+      const { stage, stage_pct: pct } = score;
+      if (Number.isInteger(stage) && stage >= 1 && stage <= 5 &&
+          Number.isInteger(pct) && pct >= 0 && pct <= 100) {
+        row.insertCell().textContent = stage;
+        const total = ((stage - 1) * 100 + pct) / 5;
+        for (const [type, value] of [["stage", pct], ["total", total]]) {
+          const cell = row.insertCell();
+          cell.className = "record-" + type;
+          if (type === "total" && total === 100) {
+            cell.classList.add("record-won");
+            cell.append("🏆 ");
+          }
+          cell.append(percent.format(value / 100));
+          cell.style.setProperty("--progress", value + "%");
+        }
+      } else {
+        for (let i = 0; i < 3; i++) row.insertCell().textContent = "—";
+      }
       return row;
     }));
     status.hidden = scores.length > 0;

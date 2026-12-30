@@ -446,6 +446,20 @@ html[lang="tlh"] .eyebrow { text-transform: none; letter-spacing: .12em; }
 
 .world-records { max-height: 32rem; overflow: auto; border: 1px solid var(--line); border-radius: .65rem; }
 .world-records table { width: 100%; border-collapse: collapse; }
+#records-mundiales td:nth-child(2) { min-width: 7em; }
+#records-mundiales :is(th, td):nth-child(4) { text-align: end; font-variant-numeric: tabular-nums; }
+@media (max-width: 700px) {
+  #records-mundiales table { min-width: 36rem; }
+  #records-mundiales :is(th, td) { padding-inline: .5rem; font-size: .86rem; }
+}
+.record-stage { color: #70ebff; }
+.record-total { color: #83f5a1; }
+.record-won { color: #ffda65; }
+.record-stage, .record-total { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.record-stage::after, .record-total::after {
+  content: ""; display: block; height: 4px; margin-top: .25rem; border-radius: 2px;
+  background: linear-gradient(to right, currentColor var(--progress), #ffffff24 var(--progress));
+}
 .world-records th, .world-records td { padding: .65rem clamp(.4rem, 2vw, 1rem); text-align: start; border-bottom: 1px solid var(--line); }
 .world-records thead { position: sticky; top: 0; background: #171525; }
 .world-records td:nth-child(2) { overflow-wrap: anywhere; }

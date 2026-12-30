@@ -1,5 +1,8 @@
 // Spanish source | English | French | Italian | German | Klingon | Neo-Sindarin.
 const localeRows = `
+Fase|Stage|Phase|Fase|Phase|mIch|Barad
+Avance de fase|Stage progress|Progression de la phase|Progresso della fase|Phasenfortschritt|mIch Ser|Chammad i varad
+Avance total|Overall progress|Progression totale|Progresso totale|Gesamtfortschritt|Quj Ser|Chammad i vaeth
 ¡Xilotrón entra en beta!|Xilotrón enters beta!|Xilotrón passe en bêta !|Xilotrón entra in beta!|Xilotrón startet in die Beta!|Beta pat moj Xilotrón!|Xilotrón minna mi Beta!
 Con esta versión cerramos la etapa alfa. Ya puedes jugar de principio a fin y descubrir la nueva secuencia final tras derrotar al Coloso de Vharak.|This release closes the alpha phase. You can now play from start to finish and discover the new ending after defeating the Colossus of Vharak.|Cette version clôt la phase alpha. Joue désormais du début à la fin et découvre la nouvelle séquence finale après avoir vaincu le Colosse de Vharak.|Questa versione chiude la fase alfa. Ora puoi giocare dall’inizio alla fine e scoprire la nuova sequenza finale dopo aver sconfitto il Colosso di Vharak.|Mit dieser Version endet die Alpha-Phase. Spiele von Anfang bis Ende und entdecke die neue Schlusssequenz nach dem Sieg über den Koloss von Vharak.|rIn alfa poH. DaH Quj Hoch DaQujlaH. Vharak qoq tIn DajeyDI’ bertlham chu’ Dalegh.|I lû Alfa tele. Sí peli vaethad o ethuil na vedui a chested i vedui vin aph dagnad i Goloss Vharak.
 Xilotrón llega a la realidad mixta.|Xilotrón comes to mixed reality.|Xilotrón arrive en réalité mixte.|Xilotrón arriva nella realtà mista.|Xilotrón kommt in die Mixed Reality.|Daq tay’Daq paw Xilotrón.|Xilotrón tôl na naneth vest.

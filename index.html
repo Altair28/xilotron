@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#0a0a12">
   <link rel="icon" href="media/nave.webp" type="image/webp">
   <link rel="preload" href="media/arte-alpha-escuadrones.webp" as="image">
-  <link rel="stylesheet" href="style.css?v=trailer-xr">
+  <link rel="stylesheet" href="style.css?v=progress08">
 </head>
 <body>
   <div id="inicio" tabindex="-1"></div>
@@ -494,9 +494,9 @@
         <h2 id="records-titulo">Récords mundiales</h2>
       </div>
       <p id="records-status" role="status">Cargando clasificación…</p>
-      <div class="world-records" hidden>
+      <div class="world-records" role="region" aria-labelledby="records-titulo" tabindex="0" hidden>
         <table aria-labelledby="records-titulo">
-          <thead><tr><th scope="col">Puesto</th><th scope="col">Piloto</th><th scope="col">Sistema</th><th scope="col">Puntuación</th></tr></thead>
+          <thead><tr><th scope="col">Puesto</th><th scope="col">Piloto</th><th scope="col">Sistema</th><th scope="col">Puntuación</th><th scope="col">Fase</th><th scope="col">Avance de fase</th><th scope="col">Avance total</th></tr></thead>
           <tbody id="records-rows"></tbody>
         </table>
       </div>
@@ -695,9 +695,9 @@
     <div class="teaser-player"></div>
     <a class="youtube-link" href="https://www.youtube.com/watch?v=yKz9unEsVpo" target="_blank" rel="noopener">Ver directamente en YouTube</a>
   </dialog>
-  <script src="locales.js?v=trailer-beta08" defer></script>
+  <script src="locales.js?v=progress08" defer></script>
   <script src="site.js?v=visor-rotulos" defer></script>
-  <script src="world-scores.js?v=records-jugadores" defer></script>
+  <script src="world-scores.js?v=progress08" defer></script>
   <script src="world-awards.js?v=1" defer></script>
 </body>
 </html>
