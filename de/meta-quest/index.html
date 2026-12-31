@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xilotrón XR — Mixed-Reality-Arcade für Meta Quest 3 und 3S</title>
+  <meta name="description" content="Spiel einen Retro-Weltraumshooter im Wohnzimmer. Weiche auf dem Bildschirm des Arcade-Automaten feindlichen Jägern aus, während Asteroiden auf dich zufliegen.">
+  <link rel="canonical" href="https://xilotron.com/de/meta-quest/">
+  <link rel="alternate" hreflang="es" href="https://xilotron.com/meta-quest/">
+  <link rel="alternate" hreflang="en" href="https://xilotron.com/en/meta-quest/">
+  <link rel="alternate" hreflang="fr" href="https://xilotron.com/fr/meta-quest/">
+  <link rel="alternate" hreflang="it" href="https://xilotron.com/it/meta-quest/">
+  <link rel="alternate" hreflang="de" href="https://xilotron.com/de/meta-quest/">
+  <link rel="alternate" hreflang="x-default" href="https://xilotron.com/meta-quest/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Xilotrón">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://xilotron.com/de/meta-quest/">
+  <meta property="og:title" content="Xilotrón XR — Mixed-Reality-Arcade für Meta Quest 3 und 3S">
+  <meta property="og:description" content="Spiel einen Retro-Weltraumshooter im Wohnzimmer. Weiche auf dem Bildschirm des Arcade-Automaten feindlichen Jägern aus, während Asteroiden auf dich zufliegen.">
+  <meta property="og:image" content="https://xilotron.com/media/trailer-xr.webp">
+  <meta property="og:image:alt" content="Xilotrón XR · Meta Quest 3 / 3S">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Xilotrón XR — Mixed-Reality-Arcade für Meta Quest 3 und 3S">
+  <meta name="twitter:description" content="Spiel einen Retro-Weltraumshooter im Wohnzimmer. Weiche auf dem Bildschirm des Arcade-Automaten feindlichen Jägern aus, während Asteroiden auf dich zufliegen.">
+  <meta name="twitter:image" content="https://xilotron.com/media/trailer-xr.webp">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Xilotrón XR", "url": "https://xilotron.com/de/meta-quest/", "description": "Spiel einen Retro-Weltraumshooter im Wohnzimmer. Weiche auf dem Bildschirm des Arcade-Automaten feindlichen Jägern aus, während Asteroiden auf dich zufliegen.", "image": "https://xilotron.com/media/trailer-xr.webp", "softwareVersion": "Beta v0.9", "author": {"@type": "Organization", "name": "Alucine Soft"}, "gamePlatform": ["Meta Quest 3", "Meta Quest 3S"], "genre": ["Shoot ’em up", "Arcade"]}</script>
+  <link rel="icon" href="/media/nave.webp" type="image/webp">
+  <link rel="stylesheet" href="/style.css?v=progress08">
+  <style>
+    body { background: radial-gradient(ellipse at 80% 12%, #30204e, transparent 40rem), var(--ink); }
+    .nav { flex-wrap: wrap; padding-block: .8rem; gap: .6rem; }
+    .langs { display: flex; font: 700 .9rem var(--display); }
+    .langs a { padding: .6rem; color: var(--muted); }
+    .langs a:hover, .langs [aria-current] { color: white; box-shadow: inset 0 -2px var(--accent); }
+    .cabinet { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 40%); align-items: center; gap: 5%; padding-block: clamp(2rem, 5vw, 5rem); }
+    .xr-illustration { box-shadow: 0 1rem 5rem #05030a88; }
+    h1 { font: 700 clamp(2.6rem, 7.6vw, 6.7rem)/1 var(--display); letter-spacing: -.06em; }
+    h1 span { color: #8be8ff; }
+    .pitch { margin-block: 1.1rem; color: var(--accent); text-wrap: balance; }
+    .lead { max-width: 51ch; font-size: clamp(1.05rem, 1.5vw, 1.28rem); }
+    .guide { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2rem; margin-block: 3rem; }
+    article { border-top: 1px solid var(--line); padding-top: 1.3rem; }
+    article h2 { font-size: 1.55rem; line-height: 1.15; letter-spacing: -.025em; margin-bottom: .8rem; color: var(--accent); }
+    article p { color: var(--muted); }
+    .xr-trailer { margin: 0; scroll-margin-top: 1rem; }
+    .game-trailer-heading + p { max-width: 75ch; margin-bottom: 1.4rem; }
+    footer { border-top: 1px solid var(--line); padding-block: 2rem; }
+    footer nav { display: flex; gap: 1rem 2rem; flex-wrap: wrap; color: var(--accent); }
+    @media(max-width: 800px) {
+      .cabinet, .guide { grid-template-columns: minmax(0,1fr); gap: 1.5rem; }
+      .xr-illustration { width: min(100%, 24rem); justify-self: center; }
+      .langs a { padding-inline: .45rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="shell nav">
+    <a class="studio" href="../"><img src="/media/nave.webp" alt="" width="32" height="25"><span>ALUCINE<strong>SOFT</strong></span></a>
+    <nav class="langs"><a href="https://xilotron.com/meta-quest/" hreflang="es" lang="es" title="Español" aria-label="Español">ES</a> <a href="https://xilotron.com/en/meta-quest/" hreflang="en" lang="en" title="English" aria-label="English">EN</a> <a href="https://xilotron.com/fr/meta-quest/" hreflang="fr" lang="fr" title="Français" aria-label="Français">FR</a> <a href="https://xilotron.com/it/meta-quest/" hreflang="it" lang="it" title="Italiano" aria-label="Italiano">IT</a> <a href="https://xilotron.com/de/meta-quest/" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch" aria-current="page">DE</a></nav>
+  </header>
+  <main class="shell">
+    <div class="cabinet">
+      <div>
+        <p class="eyebrow">Alucine Soft · Beta v0.9</p>
+        <h1>Xilotrón <span>XR</span></h1>
+        <p class="pitch">Mixed Reality für Meta Quest 3 und Quest 3S</p>
+        <p class="lead">Spiel einen Retro-Weltraumshooter im Wohnzimmer. Weiche auf dem Bildschirm des Arcade-Automaten feindlichen Jägern aus, während Asteroiden auf dich zufliegen.</p>
+        <div class="actions">
+          <a class="button primary" href="https://drive.proton.me/urls/KXE678A43C#exngEvZUym72" target="_blank" rel="noopener">Für Meta Quest 3 / 3S herunterladen</a>
+          <a class="button secondary" href="#trailer-xr">Xilotrón-XR-Trailer ansehen</a>
+        </div>
+      </div>
+      <a class="xr-illustration image-zoom" href="/media/xilotron-xr-beta.webp"><img src="/media/xilotron-xr-beta.webp" alt="Illustration des Xilotrón-XR-Automaten in einem Wohnzimmer mit virtuellen Handschuhen und einem Abfangjäger, der aus dem Bildschirm fliegt." width="1024" height="1536" fetchpriority="high"></a>
+    </div>
+    <section id="trailer-xr" class="game-trailer xr-trailer" aria-labelledby="trailer-xr-titulo">
+        <header class="game-trailer-heading">
+          <h2 id="trailer-xr-titulo">Xilotrón-XR-Trailer</h2>
+          <p>1:12</p>
+        </header>
+        <p>Xilotrón ist ein Side-Scrolling-Shoot-’em-up von Alucine Soft. Fliege durch Wellen feindlicher Jäger, sammle im Kampf Upgrades und dringe in ein außerirdisches Schiff ein.</p>
+        <video controls playsinline preload="none" poster="/media/trailer-xr.webp?v=logo-xr" width="1920" height="1080" aria-labelledby="trailer-xr-titulo">
+          <source src="/media/xilotron-trailer-xr.mp4" type="video/mp4">
+          <a href="/media/xilotron-trailer-xr.mp4">Trailer als MP4 öffnen</a>
+        </video>
+      </section>
+    <div class="guide">
+      <article><h2>Wo stelle ich den Automaten auf?</h2><p>Wähle einen Platz im Wohnzimmer, passe die Größe des Automaten an und speichere die Position für die nächste Partie.</p></article>
+<article><h2>Wie steuere ich das Raumschiff?</h2><p>Greife mit den Touch-Controllern den Joystick mit einer virtuellen Hand und drücke mit der anderen die Tasten. Du kannst auch einen Xbox-Controller über Bluetooth verwenden.</p></article>
+<article><h2>Was passiert, wenn die Scheibe bricht?</h2><p>Manche Explosionen lassen die virtuelle Scheibe reißen und Splitter aus dem Bildschirm fliegen. Feuere weiter, während die Drohne die Scheibe repariert. Im XR-Menü kannst du die Effekte anpassen.</p></article>
+    </div>
+  </main>
+  <footer class="shell">
+    <nav>
+      <a href="../">← Xilotrón</a>
+      <a href="../#records-mundiales">Weltrangliste</a>
+      <a href="../#logros-mundiales">Weltweite Erfolge</a>
+    </nav>
+  </footer>
+</body>
+</html>

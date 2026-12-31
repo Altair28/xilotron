@@ -1,5 +1,6 @@
 // Spanish source | English | French | Italian | German | Klingon | Neo-Sindarin.
 const localeRows = `
+Descubre Xilotrón XR|Explore Xilotrón XR|Découvrir Xilotrón XR|Scopri Xilotrón XR|Xilotrón XR entdecken|Xilotrón XR yInej|Tiro Xilotrón XR
 Fase|Stage|Phase|Fase|Phase|mIch|Barad
 Avance de fase|Stage progress|Progression de la phase|Progresso della fase|Phasenfortschritt|mIch Ser|Chammad i varad
 Avance total|Overall progress|Progression totale|Progresso totale|Gesamtfortschritt|Quj Ser|Chammad i vaeth
