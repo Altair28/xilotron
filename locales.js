@@ -401,17 +401,18 @@ Esta pista no se ha podido cargar.|This track could not be loaded.|Impossible de
 const languageSelector = document.querySelector("#site-language");
 const localeCodes = ["es", "en", "fr", "it", "de", "tlh", "sjn"];
 const translations = new Map(localeRows.map((row) => [row[0], row]));
+const pageLanguage = document.documentElement.lang;
 const textNodes = [];
 const attributes = [];
 const walker = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT);
 let textNode;
-while ((textNode = walker.nextNode())) {
+while (pageLanguage === "es" && (textNode = walker.nextNode())) {
   if (textNode.parentElement.closest("select, script, style")) continue;
   const key = textNode.data.trim();
   if (translations.has(key)) textNodes.push([textNode, textNode.data, key]);
 }
 
-for (const element of document.querySelectorAll("[alt], [aria-label], meta[name=description]")) {
+for (const element of pageLanguage === "es" ? document.querySelectorAll("[alt], [aria-label], meta[name=description]") : []) {
   for (const attribute of ["aria-label", "alt", "content"]) {
     const key = element.getAttribute(attribute);
     if (translations.has(key)) attributes.push([element, attribute, key]);
@@ -434,11 +435,6 @@ function setLanguage(code) {
   for (const [element, attribute, key] of attributes) {
     element.setAttribute(attribute, translateText(key));
   }
-  try {
-    localStorage.setItem("xilotron-language", language);
-  } catch {
-    // The selector still works when storage is unavailable.
-  }
   document.dispatchEvent(new Event("xilotron-language-change"));
 }
 
@@ -448,6 +444,33 @@ try {
 } catch {
   savedLanguage = null;
 }
-setLanguage(savedLanguage);
-languageSelector.addEventListener("change", () => setLanguage(languageSelector.value));
+// Localized HTML is already translated. Only the Spanish source has dictionary keys.
+const siteBase = new URL(".", document.currentScript.src);
+function languageUrl(code) {
+  const alternate = document.querySelector('link[hreflang="' + code + '"]');
+  const folder = alternate ? new URL(alternate.href).pathname.slice(1) : "";
+  const target = new URL(folder + (location.protocol === "file:" ? "index.html" : ""), siteBase);
+  target.search = location.search;
+  target.hash = location.hash;
+  target.searchParams.delete("lang");
+  if (!alternate) target.searchParams.set("lang", code);
+  return target;
+}
+
+const requestedLanguage = new URLSearchParams(location.search).get("lang");
+const preferred = ["tlh", "sjn"].includes(requestedLanguage) ? requestedLanguage : savedLanguage;
+if (pageLanguage === "es" && ["en", "fr", "it", "de"].includes(preferred)) {
+  location.replace(languageUrl(preferred));
+} else {
+  setLanguage(pageLanguage === "es" ? preferred : pageLanguage);
+}
+languageSelector.addEventListener("change", () => {
+  const code = languageSelector.value;
+  try {
+    localStorage.setItem("xilotron-language", code);
+  } catch {
+    // The target URL identifies the selected language without storage.
+  }
+  location.assign(languageUrl(code));
+});
 languageSelector.closest("label").hidden = false;

@@ -37,6 +37,8 @@ function trackFilename(button) {
   return button.dataset.track + "-" + (button.dataset.variant || mode) + ".mp3";
 }
 
+const soundtrackPath = new URL("media/ost/", document.currentScript.src).href;
+
 function showTrack() {
   const button = playlist[trackIndex];
   for (const item of allTracks) item.removeAttribute("aria-current");
@@ -47,7 +49,7 @@ function showTrack() {
   player.setAttribute("aria-label", button.textContent + " · " + label);
   trackBack.disabled = trackIndex === 0;
   trackForward.disabled = trackIndex === playlist.length - 1;
-  return "media/ost/" + trackFilename(button);
+  return soundtrackPath + trackFilename(button);
 }
 
 function selectTrack(index, autoplay) {
@@ -76,7 +78,7 @@ function updateTrackDownloads() {
     if (!playlist.includes(button)) continue;
     const version = modeLabels[button.dataset.variant || mode];
     link.download = trackFilename(button);
-    link.href = "media/ost/" + link.download;
+    link.href = soundtrackPath + link.download;
     link.textContent = label;
     link.setAttribute("aria-label", label + " · " + button.textContent.trim() + " · " + version);
   }

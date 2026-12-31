@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="msvalidate.01" content="76FF9E58F67810E07361646381BBC2DA" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xilotrón — Shoot ’em up rétro sur PC, Android et Meta Quest</title>
+  <meta name="description" content="Téléchargez Xilotrón, un jeu de tir spatial rétro sur Windows et Android. Installez une borne d’arcade dans votre salon en réalité mixte avec Meta Quest 3 ou 3S.">
+  <link rel="canonical" href="https://xilotron.com/fr/">
+  <link rel="alternate" hreflang="es" href="https://xilotron.com/">
+  <link rel="alternate" hreflang="en" href="https://xilotron.com/en/">
+  <link rel="alternate" hreflang="fr" href="https://xilotron.com/fr/">
+  <link rel="alternate" hreflang="it" href="https://xilotron.com/it/">
+  <link rel="alternate" hreflang="de" href="https://xilotron.com/de/">
+  <link rel="alternate" hreflang="x-default" href="https://xilotron.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Xilotrón">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://xilotron.com/fr/">
+  <meta property="og:title" content="Xilotrón — Shoot ’em up rétro sur PC, Android et Meta Quest">
+  <meta property="og:description" content="Téléchargez Xilotrón, un jeu de tir spatial rétro sur Windows et Android. Installez une borne d’arcade dans votre salon en réalité mixte avec Meta Quest 3 ou 3S.">
+  <meta property="og:image" content="https://xilotron.com/media/trailer-beta-v0.8.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1074">
+  <meta property="og:image:alt" content="Affiche de la bande-annonce de Xilotrón">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Xilotrón — Shoot ’em up rétro sur PC, Android et Meta Quest">
+  <meta name="twitter:description" content="Téléchargez Xilotrón, un jeu de tir spatial rétro sur Windows et Android. Installez une borne d’arcade dans votre salon en réalité mixte avec Meta Quest 3 ou 3S.">
+  <meta name="twitter:image" content="https://xilotron.com/media/trailer-beta-v0.8.webp">
+  <meta name="twitter:image:alt" content="Affiche de la bande-annonce de Xilotrón">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Xilotrón",
+    "alternateName": "Xilotron",
+    "url": "https://xilotron.com/fr/",
+    "image": "https://xilotron.com/media/trailer-beta-v0.8.webp",
+    "description": "Téléchargez Xilotrón, un jeu de tir spatial rétro sur Windows et Android. Installez une borne d’arcade dans votre salon en réalité mixte avec Meta Quest 3 ou 3S.",
+    "author": {
+      "@type": "Organization",
+      "name": "Alucine Soft"
+    },
+    "genre": [
+      "Shoot ’em up",
+      "Arcade"
+    ],
+    "gamePlatform": [
+      "Windows",
+      "Android",
+      "Meta Quest 3",
+      "Meta Quest 3S"
+    ]
+  }
+  </script>
+  <meta name="theme-color" content="#0a0a12">
+  <link rel="icon" href="../media/nave.webp" type="image/webp">
+  <link rel="preload" href="../media/arte-alpha-escuadrones.webp" as="image">
+  <link rel="stylesheet" href="../style.css?v=progress08">
+</head>
+<body>
+  <div id="inicio" tabindex="-1"></div>
+  <a class="skip" href="#contenido">Aller au contenu</a>
+  <header class="top">
+    <nav class="shell nav" aria-label="Navigation principale">
+      <a class="studio" href="#inicio" aria-label="Alucine Soft, accueil"><img src="../media/nave.webp" alt="" width="32" height="25"><span>ALUCINE<strong>SOFT</strong></span></a>
+      <div class="nav-links">
+        <a href="#juego">Le jeu</a>
+        <a href="#pelicula">Le film</a>
+        <a href="#musica">Musique</a>
+        <a href="#logros-mundiales">Succès mondiaux</a>
+        <a href="#records-mundiales">Classement mondial</a>
+        <a href="#xr">Xilotrón XR</a>
+        <a href="#notas-actualizacion">Notes de mise à jour</a>
+        <a href="#aviso-legal">Mentions légales</a>
+      </div>
+      <div class="nav-tools">
+        <a class="nav-release" href="#version">Télécharger la bêta v0.9</a>
+        <label class="site-language" hidden>
+          <span>Langue du site</span>
+          <select id="site-language" aria-label="Langue du site">
+            <option value="es" lang="es">Español</option>
+            <option value="en" lang="en">English</option>
+            <option value="fr" lang="fr" selected>Français</option>
+            <option value="it" lang="it">Italiano</option>
+            <option value="de" lang="de">Deutsch</option>
+            <option value="tlh" lang="en">Klingon</option>
+            <option value="sjn" lang="es">Élfico</option>
+          </select>
+        </label>
+      </div>
+    </nav>
+    <div class="reading-progress" aria-hidden="true"></div>
+  </header>
+  <main id="contenido">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-light" aria-hidden="true"></div>
+      <div class="shell hero-body">
+        <p class="eyebrow">Arcade spatial</p>
+        <h1 id="titulo"><img src="../media/xilotron-logo.webp" alt="Xilotrón" width="1600" height="235" fetchpriority="high"></h1>
+        <p class="pitch">Traversez l’espace ennemi.<br>Frayez-vous un chemin à travers sa flotte.</p>
+        <div class="actions">
+          <a class="button primary" href="#trailer-juego">Voir la bande-annonce du jeu</a>
+          <a class="button secondary" href="#trailer-xr">Voir la bande-annonce de Xilotrón XR</a>
+          <a class="button secondary" data-teaser href="https://www.youtube.com/watch?v=yKz9unEsVpo" target="_blank" rel="noopener">Voir le teaser du film</a>
+        </div>
+      </div>
+      <div class="shell hero-footer"><span>Windows <span class="dot"></span> Android</span><span>Illustration promotionnelle</span></div>
+    </section>
+    <section id="juego" class="shell intro section" aria-labelledby="sobre">
+      <div>
+        <p class="eyebrow">Le jeu</p>
+        <h2 id="sobre">Ouvrez le feu.<br><em>Gardez le cap.</em></h2>
+      </div>
+      <div class="intro-copy">
+        <p>Xilotrón est un shoot ’em up à défilement horizontal d’Alucine Soft. Traversez des vagues de chasseurs, récupérez des améliorations en plein combat et pénétrez dans un vaisseau extraterrestre.</p>
+        <p>Économisez vos bombes et réservez votre attaque spéciale aux boss. Observez leurs tirs pour savoir quand esquiver et quand attaquer.</p>
+      </div>
+    </section>
+    <div id="trailer-juego" class="shell game-trailer">
+      <section aria-labelledby="trailer-beta-titulo">
+        <header class="game-trailer-heading">
+          <h2 id="trailer-beta-titulo">Bande-annonce bêta v0.8</h2>
+          <p>2:30</p>
+        </header>
+        <video controls playsinline preload="none" poster="../media/trailer-beta-v0.8.webp" width="1920" height="1080" aria-labelledby="trailer-beta-titulo">
+          <source src="../media/xilotron-trailer-beta-v0.8.mp4" type="video/mp4">
+          <a href="../media/xilotron-trailer-beta-v0.8.mp4">Ouvrir la bande-annonce en MP4</a>
+        </video>
+      </section>
+    </div>
+    <section id="sectores" class="worlds" aria-labelledby="sectores-titulo">
+      <header class="shell worlds-header">
+        <p class="eyebrow">Secteurs et boss</p>
+        <h2 id="sectores-titulo">Au-delà de<br><em>l’espace ouvert.</em></h2>
+      </header>
+      <div class="worlds-grid shell" data-gallery>
+        <figure class="worlds-panorama">
+          <a class="image-zoom" href="../media/arte-batalla-espacial.webp" aria-label="Agrandir l’illustration de la bataille spatiale">
+            <img src="../media/arte-batalla-espacial.webp" alt="Le chasseur de Xilotrón affronte un serpent mécanique au milieu de vaisseaux et d’astéroïdes." loading="lazy" width="1983" height="793">
+          </a>
+          <figcaption><strong>Bataille spatiale</strong></figcaption>
+        </figure>
+        <article class="world world-corridor">
+          <a class="world-image image-zoom" href="../media/arte-alpha-corredor.webp" aria-label="Agrandir l’illustration du corridor extraterrestre"><img src="../media/arte-alpha-corredor.webp" alt="Un chasseur bleu pénètre dans un corridor biomécanique bordé de grandes défenses métalliques." loading="lazy" width="1672" height="941"></a>
+          <div class="world-copy">
+            <h3>Corridor<br>extraterrestre</h3>
+            <p>Entrez par la gueule du vaisseau et esquivez les attaques entre les parois biomécaniques.</p>
+            <a href="#captura-corredor">Voir la capture du corridor</a>
+          </div>
+        </article>
+        <article class="world world-boss">
+          <a class="world-image image-zoom" href="../media/arte-alpha-dreadnought.webp" aria-label="Agrandir l’illustration de Dreadnought"><img src="../media/arte-alpha-dreadnought.webp" alt="Dreadnought et ses satellites surplombent une planète orange." loading="lazy" width="1672" height="941"></a>
+          <div class="world-copy">
+            <h3>Dreadnought</h3>
+            <p>Une forteresse en orbite protégée par des satellites et des sphères de plasma.</p>
+            <a href="#captura-dreadnought">Voir la capture du combat</a>
+          </div>
+        </article>
+        <article class="world world-fleet">
+          <a class="world-image image-zoom" href="../media/arte-alpha-escuadrones.webp" aria-label="Agrandir l’illustration des escadrons"><img src="../media/arte-alpha-escuadrones.webp" alt="Une formation de chasseurs verts se détache sur une nébuleuse bleue et violette." loading="lazy" width="1672" height="941"></a>
+          <div class="world-copy">
+            <h3>Escadrons</h3>
+            <p>Une formation de chasseurs ennemis vient intercepter le vaisseau.</p>
+            <a href="#captura-escuadrones">Voir la capture de la vague ennemie</a>
+          </div>
+        </article>
+        <article class="world world-engendro">
+          <a class="world-image image-zoom" href="../media/arte-alpha-engendro.webp"><img src="../media/arte-alpha-engendro.webp" alt="Engeance biomécanique" loading="lazy" width="1672" height="941"></a>
+          <div class="world-copy">
+            <h3>Engeance biomécanique</h3>
+            <p>Un serpent mécanique s’enroule au-dessus de la planète.</p>
+            <a href="#captura-engendro">Voir la capture du combat</a>
+          </div>
+        </article>
+        <article class="world world-geminis">
+          <a class="world-image image-zoom" href="../media/arte-alpha-geminis.webp"><img src="../media/arte-alpha-geminis.webp" alt="Gémeaux du Vide" loading="lazy" width="1672" height="941"></a>
+          <div class="world-copy">
+            <h3>Gémeaux du Vide</h3>
+            <p>Deux moitiés concentrent leur énergie en un seul rayon.</p>
+            <a href="#captura-geminis">Voir la capture du combat</a>
+          </div>
+        </article>
+        <article class="world world-vharak">
+          <a class="world-image image-zoom" href="../media/arte-alpha-vharak.webp"><img src="../media/arte-alpha-vharak.webp" alt="Colosse de Vharak" loading="lazy" width="1672" height="941"></a>
+          <div class="world-copy">
+            <h3>Colosse de Vharak</h3>
+            <p>Survole les ruines de Vharak et évite le jet de plasma.</p>
+            <a href="#captura-vharak">Voir la capture du combat</a>
+          </div>
+        </article>
+      </div>
+      <p class="shell worlds-caption">Illustrations inspirées du jeu</p>
+    </section>
+    <section id="capturas" class="shell gallery" aria-labelledby="galeria">
+      <div class="gallery-heading"><h2 id="galeria">Captures du jeu</h2><p>Démo de Xilotrón</p></div>
+      <div class="gallery-grid" data-gallery>
+        <figure class="shot" id="captura-escuadrones">
+          <a class="image-zoom" href="../media/juego-alpha-escuadrones.webp"><img src="../media/juego-alpha-escuadrones.webp" alt="Escadrons" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Escadrons</strong></figcaption>
+        </figure>
+        <figure class="shot" id="captura-asteroides">
+          <a class="image-zoom" href="../media/juego-alpha-asteroides.webp"><img src="../media/juego-alpha-asteroides.webp" alt="Champ d’astéroïdes" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Champ d’astéroïdes</strong></figcaption>
+        </figure>
+        <figure class="shot" id="captura-anillo">
+          <a class="image-zoom" href="../media/juego-alpha-anillo.webp"><img src="../media/juego-alpha-anillo.webp" alt="Anneau orbital" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Anneau orbital</strong></figcaption>
+        </figure>
+        <figure class="shot" id="captura-corredor">
+          <a class="image-zoom" href="../media/juego-alpha-corredor.webp"><img src="../media/juego-alpha-corredor.webp" alt="Corridor extraterrestre" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Corridor extraterrestre</strong></figcaption>
+        </figure>
+        <figure class="shot" id="captura-dreadnought">
+          <a class="image-zoom" href="../media/juego-alpha-dreadnought.webp"><img src="../media/juego-alpha-dreadnought.webp" alt="Dreadnought" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Dreadnought</strong></figcaption>
+        </figure>
+        <figure class="shot" id="captura-engendro">
+          <a class="image-zoom" href="../media/juego-alpha-engendro.webp"><img src="../media/juego-alpha-engendro.webp" alt="Engeance biomécanique" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Engeance biomécanique</strong></figcaption>
+        </figure>
+        <figure class="shot" id="captura-geminis">
+          <a class="image-zoom" href="../media/juego-alpha-geminis.webp"><img src="../media/juego-alpha-geminis.webp" alt="Gémeaux du Vide" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Gémeaux du Vide</strong></figcaption>
+        </figure>
+        <figure class="shot" id="captura-vharak">
+          <a class="image-zoom" href="../media/juego-alpha-vharak.webp"><img src="../media/juego-alpha-vharak.webp" alt="Colosse de Vharak" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Colosse de Vharak</strong></figcaption>
+        </figure>
+        <figure class="shot" id="captura-kronos">
+          <a class="image-zoom" href="../media/juego-alpha-kronos.webp"><img src="../media/juego-alpha-kronos.webp" alt="Titan Kronos" width="1920" height="1080" loading="lazy"></a>
+          <figcaption><strong>Titan Kronos</strong></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="shell localization section" aria-labelledby="idiomas">
+      <div class="localization-copy">
+        <p class="eyebrow">Localisation</p>
+        <h2 id="idiomas">Sept langues.<br><em>Un mode très spécial.</em></h2>
+      </div>
+      <div class="language-panel">
+        <ul class="languages" aria-label="Langues du jeu">
+          <li>Espagnol</li><li>Anglais</li><li>Français</li><li>Italien</li><li>Allemand</li><li>Klingon</li><li>Elfique</li>
+        </ul>
+        <div id="modo-chiquito" class="chiquito">
+          <div>
+            <h3>Mode Chiquito de la Calzada</h3>
+            <p>Une localisation spéciale avec l’humour et les expressions de Chiquito.</p>
+          </div>
+          <a class="chiquito-portrait image-zoom" href="../media/chiquito-caricatura.webp" aria-label="Agrandir la caricature de Chiquito de la Calzada">
+            <img src="../media/chiquito-caricatura.webp" alt="Caricature de Chiquito de la Calzada" width="800" height="800" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </section>
+    <section id="pelicula" class="film section" aria-labelledby="film-title" data-gallery>
+      <div class="shell">
+        <div class="film-intro">
+          <div class="film-copy">
+            <p class="eyebrow">Film fictif</p>
+            <h2 id="film-title">Xilotrón<span>The Movie</span></h2>
+            <p>L’univers du jeu d’arcade réinventé en film de science-fiction. Découvrez le teaser, l’affiche et les scènes de cette production fictive.</p>
+            <a class="button film-button" data-teaser href="https://www.youtube.com/watch?v=yKz9unEsVpo" target="_blank" rel="noopener"><span class="play-mark" aria-hidden="true"></span> Lancer le teaser</a>
+          </div>
+          <a class="film-poster image-zoom" href="../media/pelicula-poster.webp" aria-label="Agrandir l’affiche fictive de Xilotrón: The Movie">
+            <img src="../media/pelicula-poster.webp" alt="Affiche fictive de Xilotrón: The Movie" width="800" height="875" loading="lazy">
+          </a>
+        </div>
+        <div class="film-gallery">
+          <div class="film-gallery-header">
+            <h3 id="fotogramas">Scènes du film</h3>
+            <div class="film-controls" hidden>
+              <span id="film-counter" aria-live="polite">1 / 7</span>
+              <button type="button" data-previous aria-label="Scène précédente">‹</button>
+              <button type="button" data-next aria-label="Scène suivante">›</button>
+            </div>
+          </div>
+          <ul class="film-reel" aria-labelledby="fotogramas">
+            <li><a class="image-zoom" href="../media/pelicula-1.webp"><img src="../media/pelicula-1.webp" alt="Deux membres d’équipage discutent dans une salle de commandement." loading="lazy"></a></li>
+            <li><a class="image-zoom" href="../media/pelicula-2.webp"><img src="../media/pelicula-2.webp" alt="Une membre de l’équipage consulte un manuel à bord du vaisseau." loading="lazy"></a></li>
+            <li><a class="image-zoom" href="../media/pelicula-3.webp"><img src="../media/pelicula-3.webp" alt="Deux pilotes marchent entre les chasseurs dans un hangar." loading="lazy"></a></li>
+            <li><a class="image-zoom" href="../media/pelicula-4.webp"><img src="../media/pelicula-4.webp" alt="L’équipage observe une structure éclairée en vert." loading="lazy"></a></li>
+            <li><a class="image-zoom" href="../media/pelicula-5.webp"><img src="../media/pelicula-5.webp" alt="Un pilote dans le cockpit d’un chasseur en pleine bataille spatiale." loading="lazy"></a></li>
+            <li><a class="image-zoom" href="../media/pelicula-6.webp"><img src="../media/pelicula-6.webp" alt="Deux personnages font un bras de fer sous les yeux de l’équipage." loading="lazy"></a></li>
+            <li><a class="image-zoom" href="../media/pelicula-7.webp"><img src="../media/pelicula-7.webp" alt="Un personnage affronte une créature mécanique géante." loading="lazy"></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="musica" class="sound section" aria-labelledby="tema">
+      <div class="shell">
+        <header class="sound-heading">
+          <div><p class="eyebrow">Bande-son intégrale</p><h2 id="tema">Le son<br><em>de Xilotrón.</em></h2></div>
+          <p>Du menu au dernier combat. Écoutez et téléchargez les morceaux en entier en Chiptune, Epic ou Chiquito.</p>
+        </header>
+        <div class="album">
+          <div class="album-player">
+            <div class="album-cover">
+              <a class="image-zoom" href="../media/arte-alpha-geminis.webp"><img src="../media/arte-alpha-geminis.webp" alt="Gémeaux du Vide" width="1672" height="941" loading="lazy"></a>
+              <div class="album-caption"><span>XILOTRÓN</span><span>Bande originale</span></div>
+            </div>
+            <div class="player-console">
+              <div class="player-heading">
+                <div><p id="track-version">Chiptune</p><h3 id="now-playing">Menu principal</h3></div>
+                <div class="player-steps" hidden>
+                  <button type="button" id="track-back" aria-label="Piste précédente">‹</button>
+                  <button type="button" id="track-forward" aria-label="Piste suivante">›</button>
+                </div>
+              </div>
+              <audio id="ost-player" controls preload="none" aria-label="Lecteur de la bande-son" src="../media/ost/menu-chiptune.mp3"><a href="../media/ost/menu-chiptune.mp3">Écouter le thème du menu</a></audio>
+              <p id="player-message" class="player-message" role="status"></p>
+            </div>
+          </div>
+          <div class="album-library" hidden>
+            <fieldset class="music-modes">
+              <legend>Mode musical</legend>
+              <div>
+                <label><input type="radio" value="chiptune" name="music-mode" checked><span>Chiptune</span></label>
+                <label><input type="radio" value="epic" name="music-mode"><span>Epic</span></label>
+                <label><input type="radio" value="chiquito" name="music-mode"><span>Chiquito</span></label>
+              </div>
+            </fieldset>
+            <section class="track-group" aria-labelledby="pistas-menu">
+              <h3 id="pistas-menu">Menu et partie</h3>
+              <ul>
+                <li>
+                  <button type="button" data-track="menu" aria-current="true">Menu principal</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Suno</small>
+                </li>
+                <li>
+                  <button type="button" data-track="fase-1">Niveau 1</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Suno</small>
+                </li>
+                <li>
+                  <button type="button" data-track="fase-2">Niveau 2</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Suno</small>
+                </li>
+                <li>
+                  <button type="button" data-track="fase-3">Niveau 3</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Altair <span aria-hidden="true">·</span> <span>Reprise par Suno</span></small>
+                </li>
+                <li>
+                  <button type="button" data-track="fase-4">Niveau 4</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Altair <span aria-hidden="true">·</span> <span>Reprise par Suno</span></small>
+                </li>
+                <li>
+                  <button type="button" data-track="fase-5">Niveau 5</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Ramon García <span aria-hidden="true">·</span> <span>Reprise par Suno</span></small>
+                </li>
+              </ul>
+            </section>
+            <section class="track-group" aria-labelledby="pistas-jefes">
+              <h3 id="pistas-jefes">Superboss</h3>
+              <ul>
+                <li>
+                  <button type="button" data-track="superjefes-i-ii">Dreadnought et l’Engeance biomécanique</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Suno</small>
+                </li>
+                <li>
+                  <button type="button" data-track="kronos">Titan Kronos</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Michiaki Watanabe <span aria-hidden="true">·</span> <span>Reprise par Suno</span></small>
+                </li>
+                <li>
+                  <button type="button" data-track="geminis">Gémeaux du Vide</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Goreboy <span aria-hidden="true">·</span> <span>Reprise par Suno</span></small>
+                </li>
+                <li>
+                  <button type="button" data-track="coloso-vharak">Colosse de Vharak</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Altair <span aria-hidden="true">·</span> <span>Reprise par Suno</span></small>
+                </li>
+                <li>
+                  <button type="button" data-track="victoria">Victoire contre un superboss</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Suno</small>
+                </li>
+              </ul>
+            </section>
+            <section class="track-group" aria-labelledby="pistas-resultados">
+              <h3 id="pistas-resultados">Résultats</h3>
+              <ul>
+                <li>
+                  <button type="button" data-track="fin-de-partida">Fin de partie</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Suno</small>
+                </li>
+                <li>
+                  <button type="button" data-track="record">Meilleurs scores</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Suno</small>
+                </li>
+              </ul>
+            </section>
+            <section class="track-group" data-music-mode="epic" aria-labelledby="pistas-creditos" hidden>
+              <h3 id="pistas-creditos">Générique</h3>
+              <ul>
+                <li>
+                  <button type="button" data-track="desenlace" data-variant="epic" data-file="desenlace.mp3">Musique du dénouement</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Suno</small>
+                </li>
+                <li>
+                  <button type="button" data-track="creditos" data-variant="epic">Générique</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Suno <span aria-hidden="true">·</span> <span>Paroles :</span> Codex</small>
+                </li>
+              </ul>
+            </section>
+            <section class="track-group" data-music-mode="chiquito" aria-labelledby="pistas-chiquito">
+              <h3 id="pistas-chiquito">Menu et partie</h3>
+              <ul>
+                <li>
+                  <button type="button" data-track="menu" data-variant="chiquito">Menu principal</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Suno</small>
+                </li>
+                <li>
+                  <button type="button" data-track="fase-1" data-variant="chiquito">Niveau 1</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Suno</small>
+                </li>
+                <li>
+                  <button type="button" data-track="fase-2" data-variant="chiquito">Niveau 2</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Suno</small>
+                </li>
+                <li>
+                  <button type="button" data-track="fase-3" data-variant="chiquito">Niveau 3</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Altair <span aria-hidden="true">·</span> <span>Reprise par Suno</span></small>
+                </li>
+                <li>
+                  <button type="button" data-track="fase-4" data-variant="chiquito">Niveau 4</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Altair <span aria-hidden="true">·</span> <span>Reprise par Suno</span></small>
+                </li>
+                <li>
+                  <button type="button" data-track="fase-5" data-variant="chiquito">Niveau 5</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Ramon García <span aria-hidden="true">·</span> <span>Reprise par Suno</span></small>
+                </li>
+              </ul>
+            </section>
+            <section class="track-group" data-music-mode="chiquito" aria-labelledby="jefes-chiquito">
+              <h3 id="jefes-chiquito">Superboss</h3>
+              <ul>
+                <li>
+                  <button type="button" data-track="superjefes-i-ii" data-variant="chiquito">Dreadnought et l’Engeance biomécanique</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Suno</small>
+                </li>
+                <li>
+                  <button type="button" data-track="kronos" data-variant="chiquito">Titan Kronos</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Michiaki Watanabe <span aria-hidden="true">·</span> <span>Reprise par Suno</span></small>
+                </li>
+                <li>
+                  <button type="button" data-track="geminis" data-variant="chiquito">Gémeaux du Vide</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Goreboy <span aria-hidden="true">·</span> <span>Reprise par Suno</span></small>
+                </li>
+                <li>
+                  <button type="button" data-track="coloso-vharak" data-variant="chiquito">Colosse de Vharak</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Altair <span aria-hidden="true">·</span> <span>Reprise par Suno</span></small>
+                </li>
+                <li>
+                  <button type="button" data-track="victoria" data-variant="chiquito">Victoire contre un superboss</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Suno</small>
+                </li>
+              </ul>
+            </section>
+            <section class="track-group" data-music-mode="chiquito" aria-labelledby="resultados-chiquito">
+              <h3 id="resultados-chiquito">Résultats</h3>
+              <ul>
+                <li>
+                  <button type="button" data-track="fin-de-partida" data-variant="chiquito">Fin de partie</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Suno</small>
+                </li>
+                <li>
+                  <button type="button" data-track="record" data-variant="chiquito">Meilleurs scores</button>
+                  <small class="track-credit"><span>Auteur d’origine :</span> Suno</small>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="version" class="shell section release" aria-labelledby="prealfa">
+      <div><p class="eyebrow">Version en développement</p><h2 id="prealfa">Beta v0.9</h2>
+        <p class="release-copy">Choisissez votre plateforme pour ouvrir le téléchargement dans Proton Drive.</p>
+        <div class="actions release-downloads">
+          <a class="button primary" href="https://drive.proton.me/urls/1VSWJX9AE8#T2KmgIlnCirT" target="_blank" rel="noopener">Télécharger pour Windows</a>
+          <a class="button secondary" href="https://drive.proton.me/urls/0791JFD5H0#YK9wgxoDhEjl" target="_blank" rel="noopener">Télécharger pour Android</a>
+          <a class="button secondary" href="https://drive.proton.me/urls/KXE678A43C#exngEvZUym72" target="_blank" rel="noopener">Télécharger pour Meta Quest 3 / 3S</a>
+        </div>
+      </div>
+      <div class="controls">
+        <h3>Commandes clavier</h3>
+        <dl>
+          <div><dt>Déplacer le vaisseau</dt><dd>Flèches ou <kbd>QAOP</kbd></dd></div>
+          <div><dt>Tirer</dt><dd><kbd>Espace</kbd></dd></div>
+          <div><dt>Bombe</dt><dd><kbd>Enter</kbd></dd></div>
+          <div><dt>Attaque spéciale</dt><dd><kbd>M</kbd></dd></div>
+          <div><dt>Pause</dt><dd><kbd>P</kbd> ou <kbd>Esc</kbd></dd></div>
+        </dl>
+      </div>
+    </section>
+    <section id="xr" class="shell section" aria-labelledby="xr-titulo">
+      <div class="gallery-heading">
+        <h2 id="xr-titulo">Xilotrón XR</h2>
+      </div>
+      <div class="xr-layout">
+        <a class="image-zoom xr-illustration" href="../media/xilotron-xr-beta.webp">
+          <img src="../media/xilotron-xr-beta.webp" alt="Illustration de la borne Xilotrón XR dans un salon, avec des gants virtuels et un intercepteur qui jaillit de l’écran." width="1024" height="1536" loading="lazy">
+        </a>
+        <div>
+          <div class="xr-intro">
+            <h3>Réalité mixte pour Meta Quest 3 et Quest 3S</h3>
+            <p>Allume la borne et prépare-toi à voir Xilotrón jaillir de l’écran ! Avec Meta Quest 3 ou Quest 3S, place la borne dans ton salon, saisis le joystick avec tes gants virtuels et appuie sur les boutons du bout des doigts.</p>
+            <p>Pendant la partie, les effets XR te surprendront au-delà de l’écran. Les lumières de la borne pulsent au rythme de la musique et colorent le sol. À la victoire, regarde autour de toi. Un feu d’artifice éclate avec un son spatialisé !</p>
+          </div>
+          <article class="controls">
+            <h3>Exclusif à la version XR</h3>
+            <ul>
+              <li>Interaction physique avec le joystick et les boutons de la borne.</li>
+              <li>Compatible avec les manettes Touch et Xbox Bluetooth.</li>
+              <li>Place et redimensionne la borne, puis enregistre sa position.</li>
+              <li>Des astéroïdes, des vaisseaux et des débris jaillissent de l’écran.</li>
+              <li>Certaines explosions peuvent briser la vitre. Un drone la répare rapidement.</li>
+              <li>Marquise animée à matrice de LED.</li>
+              <li>Effets lumineux synchronisés avec la musique.</li>
+              <li>Feux d’artifice avec son spatialisé.</li>
+              <li>Effets de profondeur 3D à l’écran.</li>
+              <li>Panneau de réglages pour personnaliser les effets XR.</li>
+            </ul>
+            <div class="actions release-downloads">
+              <a class="button primary" href="https://drive.proton.me/urls/KXE678A43C#exngEvZUym72" target="_blank" rel="noopener">Télécharger pour Meta Quest 3 / 3S</a>
+            </div>
+          </article>
+        </div>
+      </div>
+      <section id="trailer-xr" class="game-trailer xr-trailer" aria-labelledby="trailer-xr-titulo">
+        <header class="game-trailer-heading">
+          <h3 id="trailer-xr-titulo">Bande-annonce de Xilotrón XR</h3>
+          <p>1:12</p>
+        </header>
+        <video controls playsinline preload="none" poster="../media/trailer-xr.webp?v=logo-xr" width="1920" height="1080" aria-labelledby="trailer-xr-titulo">
+          <source src="../media/xilotron-trailer-xr.mp4" type="video/mp4">
+          <a href="../media/xilotron-trailer-xr.mp4">Ouvrir la bande-annonce en MP4</a>
+        </video>
+      </section>
+    </section>
+    <section id="records-mundiales" class="shell section" aria-labelledby="records-titulo">
+      <div class="gallery-heading">
+        <h2 id="records-titulo">Classement mondial</h2>
+      </div>
+      <p id="records-status" role="status">Chargement du classement…</p>
+      <div class="world-records" role="region" aria-labelledby="records-titulo" tabindex="0" hidden>
+        <table aria-labelledby="records-titulo">
+          <thead><tr><th scope="col">Rang</th><th scope="col">Pilote</th><th scope="col">Système</th><th scope="col">Score</th><th scope="col">Phase</th><th scope="col">Progression de la phase</th><th scope="col">Progression totale</th></tr></thead>
+          <tbody id="records-rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <section id="logros-mundiales" class="shell section" aria-labelledby="logros-titulo">
+      <div class="gallery-heading"><h2 id="logros-titulo">Succès mondiaux</h2></div>
+      <p>Pourcentage parmi les pilotes qui partagent leurs succès.</p>
+      <p id="logros-status" role="status">Chargement des pourcentages…</p>
+      <div class="world-records world-awards">
+        <table aria-labelledby="logros-titulo">
+          <thead><tr><th scope="col">Icône</th><th scope="col">Succès</th><th scope="col">Description</th><th scope="col">% des pilotes</th></tr></thead>
+          <tbody>
+          <tr><td><img src="../media/logros/kills_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">PREMIER CONTACT</th><td>DÉTRUIS TON PREMIER ENNEMI</td><td data-award="kills_1">—</td></tr>
+          <tr><td><img src="../media/logros/kills_100.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">CENTURION</th><td>DÉTRUIS 100 ENNEMIS AU TOTAL</td><td data-award="kills_100">—</td></tr>
+          <tr><td><img src="../media/logros/kills_1000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">FLÉAU STELLAIRE</th><td>DÉTRUIS 1000 ENNEMIS AU TOTAL</td><td data-award="kills_1000">—</td></tr>
+          <tr><td><img src="../media/logros/kills_10000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">FIN DE LA FLOTTE</th><td>DÉTRUIS 10000 ENNEMIS AU TOTAL</td><td data-award="kills_10000">—</td></tr>
+          <tr><td><img src="../media/logros/kills_100000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">LÉGENDE GALACTIQUE</th><td>DÉTRUIS 100000 ENNEMIS AU TOTAL</td><td data-award="kills_100000">—</td></tr>
+          <tr><td><img src="../media/logros/streak_100.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">CENT EN UNE FOIS</th><td>DÉTRUIS 100 ENNEMIS EN UNE PARTIE</td><td data-award="streak_100">—</td></tr>
+          <tr><td><img src="../media/logros/games_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">BAPTÊME DU FEU</th><td>TERMINE TA PREMIÈRE PARTIE</td><td data-award="games_1">—</td></tr>
+          <tr><td><img src="../media/logros/games_10.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">ENCORE UNE PIÈCE</th><td>TERMINE 10 PARTIES</td><td data-award="games_10">—</td></tr>
+          <tr><td><img src="../media/logros/games_50.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">HABITUÉ DU COIN</th><td>TERMINE 50 PARTIES</td><td data-award="games_50">—</td></tr>
+          <tr><td><img src="../media/logros/games_100.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">VÉTÉRAN DU COCKPIT</th><td>TERMINE 100 PARTIES</td><td data-award="games_100">—</td></tr>
+          <tr><td><img src="../media/logros/minutes_60.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">HEURE DE POINTE</th><td>JOUE 60 MINUTES EN TOUT</td><td data-award="minutes_60">—</td></tr>
+          <tr><td><img src="../media/logros/minutes_600.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">SERVICE DE NUIT</th><td>JOUE 600 MINUTES EN TOUT</td><td data-award="minutes_600">—</td></tr>
+          <tr><td><img src="../media/logros/best_100000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">SIX CHIFFRES</th><td>MARQUE 100000 POINTS EN UNE PARTIE</td><td data-award="best_100000">—</td></tr>
+          <tr><td><img src="../media/logros/best_200000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">QUITTE OU DOUBLE</th><td>MARQUE 200000 POINTS EN UNE PARTIE</td><td data-award="best_200000">—</td></tr>
+          <tr><td><img src="../media/logros/best_350000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">AS DES AS</th><td>MARQUE 350000 POINTS EN UNE PARTIE</td><td data-award="best_350000">—</td></tr>
+          <tr><td><img src="../media/logros/bosses_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">TUEUR DE GÉANTS</th><td>BATS TON PREMIER SUPER BOSS</td><td data-award="bosses_1">—</td></tr>
+          <tr><td><img src="../media/logros/bosses_10.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">CHASSEUR DE PRIMES</th><td>BATS 10 SUPER BOSS AU TOTAL</td><td data-award="bosses_10">—</td></tr>
+          <tr><td><img src="../media/logros/bosses_100.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">LE DERNIER TITAN</th><td>BATS 100 SUPER BOSS AU TOTAL</td><td data-award="bosses_100">—</td></tr>
+          <tr><td><img src="../media/logros/powers_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">PREMIÈRE ÉTINCELLE</th><td>ACTIVE TON PREMIER SUPER POUVOIR</td><td data-award="powers_1">—</td></tr>
+          <tr><td><img src="../media/logros/powers_50.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">SURCHARGE</th><td>ACTIVE 50 SUPER POUVOIRS AU TOTAL</td><td data-award="powers_50">—</td></tr>
+          <tr><td><img src="../media/logros/clean_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">VOL PARFAIT</th><td>BATS LE SUPERBOSS SANS MOURIR DE TOUT LE NIVEAU</td><td data-award="clean_1">—</td></tr>
+          <tr><td><img src="../media/logros/no_bomb_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">MÈCHE INTACTE</th><td>BATS UN SUPER BOSS SANS BOMBE DEPUIS LE DERNIER</td><td data-award="no_bomb_1">—</td></tr>
+          <tr><td><img src="../media/logros/last_life_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">AU BORD DU GOUFFRE</th><td>BATS UN SUPER BOSS AVEC TA DERNIÈRE VIE</td><td data-award="last_life_1">—</td></tr>
+          <tr><td><img src="../media/logros/wins_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">LA CHUTE DE VHARAK</th><td>BATS VHARAK AU COMBAT FINAL</td><td data-award="wins_1">—</td></tr>
+          <tr><td><img src="../media/logros/sb1_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">DÉBRIS SPATIAUX</th><td>VAINCRE DREADNOUGHT</td><td data-award="sb1_1">—</td></tr>
+          <tr><td><img src="../media/logros/sb2_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">CAUCHEMAR RECYCLÉ</th><td>VAINCRE ENGEANCE BIOMÉCANIQUE</td><td data-award="sb2_1">—</td></tr>
+          <tr><td><img src="../media/logros/sb3_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">TEMPS MORT</th><td>VAINCRE TITAN KRONOS</td><td data-award="sb3_1">—</td></tr>
+          <tr><td><img src="../media/logros/sb4_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">DEUX POUR UN</th><td>VAINCRE GÉMEAUX DU VIDE</td><td data-award="sb4_1">—</td></tr>
+          <tr><td><img src="../media/logros/coins_1000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">MONNAIE SPATIALE</th><td>RAMASSE 1000 PIÈCES EN TOUT</td><td data-award="coins_1000">—</td></tr>
+          <tr><td><img src="../media/logros/coins_10000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">ON ENCAISSE</th><td>RAMASSE 10000 PIÈCES EN TOUT</td><td data-award="coins_10000">—</td></tr>
+          <tr><td><img src="../media/logros/coins_100000.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">PLEIN AUX AS</th><td>RAMASSE 100000 PIÈCES EN TOUT</td><td data-award="coins_100000">—</td></tr>
+          <tr><td><img src="../media/logros/field_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">PAS UNE ÉGRATIGNURE</th><td>PHASE 2 : TRAVERSE LES ASTÉROÏDES SANS MOURIR</td><td data-award="field_1">—</td></tr>
+          <tr><td><img src="../media/logros/fistro_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">FISTRO!</th><td>JOUE TA PREMIÈRE PARTIE EN MODE CHIQUITO</td><td data-award="fistro_1">—</td></tr>
+          <tr><td><img src="../media/logros/testpilot_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">PILOTE D’ESSAI</th><td>PERDS TES VAISSEAUX SANS ABATTRE D’ENNEMIS</td><td data-award="testpilot_1">—</td></tr>
+          <tr><td><img src="../media/logros/pacifist_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">PACIFISTE</th><td>ATTEINS LE SUPERBOSS SANS TUER PAR TIR OU BOMBE</td><td data-award="pacifist_1">—</td></tr>
+          <tr><td><img src="../media/logros/stock_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">SANS BONUS</th><td>BATS LE SUPERBOSS SANS BONUS DANS LE NIVEAU</td><td data-award="stock_1">—</td></tr>
+          <tr><td><img src="../media/logros/arsenal_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">ARMÉ JUSQU’AUX DENTS</th><td>DOUBLE/TRIPLE, VITESSE ET MISSILES MAX + VERTICAL, 2 PODS</td><td data-award="arsenal_1">—</td></tr>
+          <tr><td><img src="../media/logros/david_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">DAVID CONTRE GOLIATH</th><td>BATS UN SUPERBOSS AU TIR DE BASE SEUL</td><td data-award="david_1">—</td></tr>
+          <tr><td><img src="../media/logros/butter_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">DEUX MAINS GAUCHES</th><td>PERDS UN VAISSEAU DANS LES 5 S APRÈS UN 1UP</td><td data-award="butter_1">—</td></tr>
+          <tr><td><img src="../media/logros/untouchable_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">INTOUCHABLE</th><td>FINIS UN NIVEAU SANS CHOC, BOUCLIER INCLUS</td><td data-award="untouchable_1">—</td></tr>
+          <tr><td><img src="../media/logros/collector_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">LE COLLECTIONNEUR</th><td>RAMASSE LES 10 BONUS EN UNE PARTIE</td><td data-award="collector_1">—</td></tr>
+          <tr><td><img src="../media/logros/kamikaze_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">KAMIKAZE</th><td>DÉTRUIS LES DEUX VAISSEAUX EN UN CHOC</td><td data-award="kamikaze_1">—</td></tr>
+          <tr><td><img src="../media/logros/sparta_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">ICI C’EST SPARTE</th><td>ABATS 300 ENNEMIS SANS PERDRE DE VAISSEAU</td><td data-award="sparta_1">—</td></tr>
+          <tr><td><img src="../media/logros/legend_1.webp" width="56" height="56" loading="lazy" alt=""></td><th scope="row">LÉGENDE DE XILOTRÓN</th><td>FINIS LES 5 NIVEAUX SANS PERDRE DE VAISSEAU</td><td data-award="legend_1">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section id="notas-actualizacion" class="shell section" aria-labelledby="notas-titulo">
+      <h2 id="notas-titulo">Notes de mise à jour</h2>
+      <article class="controls">
+        <h3>Beta v0.9</h3>
+        <ul>
+          <li>Records plus détaillés. Chaque nouveau record local ou mondial indique le niveau atteint, son pourcentage d’achèvement et la progression totale. Chacun des cinq niveaux vaut 20 % du total.</li>
+          <li>Sept nouveaux succès. Xilotrón compte désormais 44 succès.
+            <ul>
+              <li>DAVID CONTRE GOLIATH. Bats un superboss au tir de base, sans améliorations ni bombes pendant le combat.</li>
+              <li>DEUX MAINS GAUCHES. Perds un vaisseau dans les cinq secondes suivant l’obtention d’une vie supplémentaire.</li>
+              <li>INTOUCHABLE. Termine tout un niveau, superboss compris, sans subir un seul impact. Les coups absorbés par le bouclier comptent aussi.</li>
+              <li>LE COLLECTIONNEUR. Ramasse au moins une fois chacun des dix types d’amélioration en une partie.</li>
+              <li>KAMIKAZE. Percute un ennemi de façon à détruire les deux vaisseaux.</li>
+              <li>ICI C’EST SPARTE. Détruis 300 ennemis sans perdre de vaisseau.</li>
+              <li>LÉGENDE DE XILOTRÓN. Termine les cinq niveaux depuis le début sans perdre un seul vaisseau.</li>
+            </ul>
+          </li>
+          <li>Tes derniers succès en un coup d’œil. NOUVEAU signale les succès tout juste débloqués. Ceux que tu n’as pas encore vus gardent leur étiquette quand tu quittes la liste.</li>
+          <li>Plus de profondeur dans Xilotrón XR. En jeu, étoiles et poussière stellaire se répartissent à différentes distances. Ton vaisseau entre en combat par une nouvelle manœuvre en vraie 3D qui commence hors de l’écran de la borne.</li>
+          <li>Migration vers Godot 4.8. Les versions Windows, Android et Meta Quest de Xilotrón utilisent désormais le moteur Godot 4.8.</li>
+          <li>Autres corrections et petites améliorations.</li>
+        </ul>
+      </article>
+      <article class="controls">
+        <h3>Beta v0.8</h3>
+        <ul>
+          <li>Objectifs de score plus réalistes. Le seuil de Quitte ou double passe à 200 000 points et celui de l’As des as à 350 000. Six chiffres reste à 100 000. Ton meilleur score en une partie compte et tes progrès sont conservés.</li>
+          <li>Quatre nouveaux succès. La collection passe à 37. Perds tous tes vaisseaux sans détruire d’ennemis pour Pilote d’essai, atteins le superboss sans élimination par tir ou bombe pour Pacifiste, ou bats-le sans ramasser d’améliorations pendant le niveau pour Avec les moyens du bord. Pour Armé jusqu’aux dents, réunis le tir double ou triple de niveau 3, le tir vertical, les deux modules, la vitesse maximale et tous les niveaux de missiles.</li>
+          <li>Célébrations du top 100 mondial. Quand tu entres dans le classement mondial, ton rang s’affiche au milieu des feux d’artifice et des confettis. Le podium a sa propre célébration avec une couronne pour la première place et des coupes d’argent et de bronze pour les deuxième et troisième. Sur Quest, feux et confettis entourent la borne et le panneau lumineux annonce ton rang.</li>
+          <li>Succès au retour au menu. Les succès débloqués s’affichent un par un en bas, avec leur insigne, les éclairs et le son de victoire contre les superboss.</li>
+          <li>Textes du panneau lumineux XR. Les noms des succès sont centrés et redimensionnés pour s’afficher en entier dans toutes les langues.</li>
+          <li>Plus de liberté de mouvement en XR. Place la borne à la distance de ton choix du casque et règle sa taille de 65 % à 135 %. Quand tu déplaces le panneau d’options à la main ou avec une manette Touch, il pivote autour du point de prise.</li>
+        </ul>
+      </article>
+      <article class="controls">
+        <h3>Beta v0.7</h3>
+        <ul>
+          <li>Records mondiaux. Chaque joueur peut avoir un score au classement mondial par appareil. Un meilleur score sur cet appareil remplace le précédent. Tu peux figurer au classement mondial même sans battre le plus petit record local.</li>
+          <li>Ton rang mondial. Si tu entres dans le top 100 ou améliores ton score au classement, ton rang et ton score s’affichent. Les cinq premières places ont une notification spéciale.</li>
+          <li>Tourne les pages du doigt. Sur écran tactile, fais glisser la liste des records mondiaux ou des succès vers la gauche ou la droite. En XR, fais glisser l’index virtuel sur la vitre de la borne. En relâchant, la page la plus visible se cale en place.</li>
+          <li>Téléchargement allégé. L’optimisation de la séquence finale du hangar a réduit la taille du jeu de près de 70 Mo.</li>
+          <li>Autres ajustements. Nous avons corrigé plusieurs bugs et apporté d’autres petites améliorations.</li>
+        </ul>
+      </article>
+      <article class="controls">
+        <h3>Beta v0.6</h3>
+        <ul>
+          <li>Nouveau système de succès. Débloque 33 succès et découvre de nouveaux défis à chaque niveau.</li>
+          <li>Classement mondial en ligne. Publie ton meilleur score, défie tes amis et découvre ton rang parmi les pilotes du monde entier.</li>
+          <li>Plus de profondeur en XR. Sur Meta Quest 3 et 3S, les étoiles du menu, les décors des cinq niveaux et les arènes des quatre premiers superboss bénéficient d’effets de profondeur 3D sur l’écran de la borne.</li>
+          <li>Correctifs et performances. Nous avons corrigé plusieurs bugs, amélioré les performances et apporté de petites améliorations dans tout le jeu.</li>
+        </ul>
+      </article>
+      <article class="controls">
+        <h3>Beta v0.5</h3>
+        <ul>
+          <li><strong>Xilotrón passe en bêta !</strong> Cette version clôt la phase alpha. Joue désormais du début à la fin et découvre la nouvelle séquence finale après avoir vaincu le Colosse de Vharak.</li>
+          <li><strong>Xilotrón arrive en réalité mixte.</strong> Pour le moment, la nouvelle version XR est réservée aux Meta Quest 3 et Meta Quest 3S.</li>
+          <li><strong>THORAX entre en scène.</strong> Le niveau 5 a désormais son propre mini-boss. Affronte THORAX avant d’atteindre le Colosse de Vharak.</li>
+          <li><strong>Le Colosse de Vharak grandit de 7 %.</strong> Chacun de ses pas fait trembler l’écran quand il entre en combat. Son attaque au plasma gagne de nouveaux effets visuels. Une fois vaincu, son cerveau bat avant qu’il n’éclate en une série d’explosions.</li>
+          <li><strong>Bombes plus puissantes.</strong> Elles infligent désormais 40 points de dégâts et éliminent les boules de plasma tirées par le premier superboss. Elles peuvent aussi détruire toute une formation d’intercepteurs émeraude à son entrée à l’écran.</li>
+          <li><strong>Nouvelle musique pour le dénouement.</strong> Un nouveau morceau accompagne le voyage du retour après la bataille finale.</li>
+          <li><strong>Nouveaux génériques.</strong> Des images des cinq niveaux accompagnent le générique du jeu avant celui du film. Les deux sont traduits dans les langues du jeu.</li>
+          <li><strong>Améliorations et ajustements.</strong> Nous avons amélioré les graphismes et ajusté la difficulté. Nous avons aussi corrigé de nombreux bugs et apporté de petites améliorations dans tout le jeu.</li>
+        </ul>
+      </article>
+      <article class="controls">
+        <h3>Alpha v0.4.0</h3>
+        <ul>
+          <li>Nouvelle intro de Xilotrón. Deux lasers dessinent le titre depuis les extrémités et se rejoignent au-dessus du vaisseau dans un éclair, avec des étincelles et de nouveaux effets sonores.</li>
+          <li>Saut spatial. Un nouveau bruit de propulsion accompagne l’arrivée du vaisseau au début de la partie et à chaque réapparition après la perte d’une vie.</li>
+          <li>Nouvel écho stéréo pour les voix. « Get Ready », « Superpower » et l’annonce de vie supplémentaire ont désormais un écho spatial. Les autres bonus et les S d’énergie produisent un écho plus discret. Les voix de Chiquito restent identiques.</li>
+          <li>Refonte visuelle du serpent mécanique. Le serpent porte une nouvelle armure métallique. Les articulations roses s’allument de la queue à la tête pour annoncer l’attaque. Puis il ouvre la gueule et lance une boule de feu qui laisse une traînée de braises.</li>
+          <li>Bouclier. Correction d’un bug qui pouvait faire perdre une vie en heurtant un vaisseau ennemi, un astéroïde ou un fragment malgré des charges restantes. Le bouclier absorbe désormais le choc même avec une seule charge. Le contact continu avec le même objet compte comme une seule collision.</li>
+        </ul>
+      </article>
+      <article class="controls">
+        <h3>Alpha v0.3.3</h3>
+        <ul>
+          <li>Correction d’un bug qui empêchait de sélectionner les options de l’avis de mise à jour à la manette. Dans l’avis de mise à jour, sélectionnez une option avec les flèches, la croix directionnelle ou le stick gauche. Validez avec Espace ou le bouton A de la manette (ou son équivalent). Sur Android, touchez l’option voulue.</li>
+        </ul>
+      </article>
+      <article class="controls">
+        <h3>Alpha v0.3.2</h3>
+        <ul>
+          <li><strong>Musique de victoire.</strong> Après la défaite d’un superboss, la musique démarre dès que les pièces apparaissent, après le flash de l’explosion. Vous pouvez l’écouter en ramassant les pièces avant le démarrage des propulseurs. Ce changement concerne les versions originale, Epic et Chiquito.</li>
+        </ul>
+      </article>
+      <article class="controls">
+        <h3>Alpha v0.3.1</h3>
+        <ul>
+          <li><strong>Alerte de mise à jour.</strong> Au démarrage, vous pouvez ouvrir la page de téléchargement, ignorer la nouvelle version ou annuler pour recevoir un rappel au prochain démarrage.</li>
+          <li>L’alerte reprend la police et les couleurs du menu. La version en bas à droite s’affiche dans la langue du jeu.</li>
+        </ul>
+      </article>
+      <article class="controls">
+        <h3>Alpha v0.3</h3>
+        <ul>
+          <li><strong>Interface Titane.</strong> Les barres supérieure et inférieure arborent des panneaux métalliques, des chiffres très contrastés et des voyants pour l’énergie, les bombes, les missiles et la vitesse. Elles gardent leurs dimensions, la disposition des commandes et toutes leurs fonctions.</li>
+          <li>Le couloir extraterrestre du niveau 3 gagne en netteté. Les 18 voyants des consoles et des portes s’allument en huit groupes, chacun à son rythme.</li>
+          <li><strong>Médailles d’or.</strong> Chaque médaille ramassée rapporte 50 points et éclate en une pluie d’étincelles dorées. Les ennemis ordinaires en lâchent une, les mini-boss quatre et les boss de fin dix. La tête et chaque segment du serpent en laissent une à leur destruction. Les carriers ne lâchent que leur bonus.</li>
+          <li><strong>Nouvelles icônes de bonus en 3D.</strong> Addon, Double, Missile, Triple, Vertical, Speed et Shield tournent désormais sur eux-mêmes. Chaque plaque métallique a sa couleur et son emblème en relief. Les coins coupés les distinguent des médailles. Ramasse un bonus pour voir jaillir une pluie de petites particules lumineuses de la couleur de son icône.</li>
+        </ul>
+        <h3>Alpha v0.2</h3>
+        <ul>
+          <li>Le Colosse de Vharak a désormais sa propre bande-son</li>
+        </ul>
+        <h3>Alpha v0.1</h3>
+        <ul>
+          <li><strong>Le niveau 5 sur Vharak est jouable.</strong> Affrontez de nouveaux ennemis et atteignez le Colosse de Vharak, le boss final.</li>
+          <li><strong>Nouveau bonus de bouclier.</strong> Ramassez-le pour protéger votre vaisseau. Le bouclier absorbe deux impacts et se brise au second.</li>
+          <li><strong>Touches personnalisables.</strong> Choisissez vos touches dans le menu Options.</li>
+          <li><strong>Choisissez votre niveau de départ.</strong> Dans Options, choisissez un niveau déjà débloqué pour commencer une partie.</li>
+          <li><strong>Champ d’astéroïdes raccourci.</strong> Le niveau dure désormais 50 secondes au lieu de 60.</li>
+        </ul>
+        <h3>Pré-alpha v0.21</h3>
+        <ul>
+          <li><strong>Blocage corrigé en appuyant sur Jouer.</strong> Sous Windows et Android, la partie démarre de nouveau depuis le menu.</li>
+        </ul>
+        <h3>Pré-alpha v0.20</h3>
+        <ul>
+          <li><strong>Intercepteur Émeraude.</strong> Cinq chasseurs arrivent par la droite, l’un après l’autre. Ils font un tonneau complet en descendant, allument leurs propulseurs pour se mettre en pointe et ouvrent le feu une fois en position.</li>
+          <li><strong>Nouveau missile du Carrier.</strong> Dès le niveau 2, le Carrier lance un missile rouge redessiné qui vous poursuit en laissant une traînée de flammes et de braises.</li>
+          <li><strong>Nouvelles manœuvres ennemies.</strong> Le chasseur violet tourne sur lui-même en fonçant sur vous. La sphère dorée se déplace plus lentement et tire huit projectiles verts dans toutes les directions chaque fois qu’elle expose son noyau ou sa grille arrière.</li>
+          <li><strong>Nouvelle entrée de votre vaisseau.</strong> Au départ ou après la perte d’une vie, le vaisseau passe près de la caméra, s’incline sur le côté et recule jusqu’à sa position. Une fois en place, il clignote pendant deux secondes de protection durant lesquelles vous pouvez déjà le piloter.</li>
+          <li><strong>Retour au menu depuis la pause sur Android.</strong> Si vous jouez sans manette, touchez <strong>Menu</strong> sur l’écran de pause.</li>
+          <li><strong>Votre préférence musicale est enregistrée.</strong> À la prochaine ouverture du jeu, le dernier style choisi sera joué.</li>
+        </ul>
+      </article>
+    </section>
+    <section id="aviso-legal" class="shell section" aria-labelledby="aviso-legal-titulo">
+      <h2 id="aviso-legal-titulo">MENTIONS LÉGALES — XILOTRÓN</h2>
+      <div class="controls">
+        <p>Xilotrón est un projet indépendant réalisé par des amateurs à des fins artistiques, récréatives, nostalgiques et humoristiques. Il est distribué gratuitement et sans but lucratif.</p>
+        <p>Le projet rend hommage aux jeux vidéo classiques ainsi qu’au cinéma d’action et de science-fiction.</p>
+        <p>Les représentations cinématographiques de Xilotrón: The Movie sont entièrement fictives. Certaines images, voix et compositions musicales ont été créées ou modifiées à l’aide d’outils d’intelligence artificielle.</p>
+        <p>Les personnalités publiques représentées n’ont pas participé au développement du projet. Il n’existe avec elles aucune affiliation, aucun parrainage ni aucune collaboration officielle.</p>
+        <p>Les noms, images, voix, marques et œuvres de tiers appartiennent à leurs titulaires respectifs.</p>
+        <p>Si un titulaire de droits estime qu’un contenu porte atteinte à ses droits, il peut contacter la personne responsable du projet par e-mail à l’adresse <a href="mailto:xilotrongame@proton.me"><u>xilotrongame@proton.me</u></a> pour demander l’examen ou le retrait du contenu.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="shell nav"><a class="studio" href="#inicio">ALUCINE<strong>SOFT</strong></a><span>Xilotrón</span></div></footer>
+  <a class="back-to-top" href="#inicio"><span>Retour en haut</span></a>
+  <dialog class="image-viewer" aria-labelledby="image-title">
+    <div class="image-viewer-panel">
+      <div class="image-viewer-header">
+        <h2 id="image-title">Image agrandie</h2>
+        <form method="dialog"><button type="submit" autofocus>Fermer</button></form>
+      </div>
+      <div class="image-viewer-stage"><img alt=""></div>
+      <div class="image-viewer-footer">
+        <button type="button" data-image-back>Précédent</button>
+        <span class="image-viewer-index" aria-live="polite"></span>
+        <button type="button" data-image-next>Suivant</button>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="teaser-dialog" aria-labelledby="teaser-title">
+    <div class="teaser-header">
+      <h2 id="teaser-title">Teaser de Xilotrón: The Movie</h2>
+      <form method="dialog"><button type="submit" autofocus>Fermer</button></form>
+    </div>
+    <div class="teaser-player"></div>
+    <a class="youtube-link" href="https://www.youtube.com/watch?v=yKz9unEsVpo" target="_blank" rel="noopener">Voir sur YouTube</a>
+  </dialog>
+  <script src="../locales.js?v=i18n1" defer></script>
+  <script src="../site.js?v=i18n1" defer></script>
+  <script src="../world-scores.js?v=progress08" defer></script>
+  <script src="../world-awards.js?v=1" defer></script>
+</body>
+</html>
